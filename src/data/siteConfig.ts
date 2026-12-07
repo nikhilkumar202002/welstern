@@ -43,16 +43,28 @@ export const siteConfig = {
     { label: 'Properties', current: false },
   ],
 
-  /** Contact details: all null until the client confirms them. */
+  /** Contact details confirmed by the client. Kochi is the primary clinic. */
   contact: {
-    confirmed: false,
-    phone: null as string | null,
+    confirmed: true,
+    phone: '+91 8878478488' as string | null,
     whatsapp: null as string | null,
     email: null as string | null,
     addressLines: null as string[] | null,
-    city: null as string | null,
-    hours: null as string[] | null,
+    city: 'Kochi · Bengaluru' as string | null,
+    hours: ['Monday – Saturday: 10:00 am – 7:30 pm', 'Sunday: Closed'] as string[] | null,
     mapUrl: null as string | null,
+    locations: [
+      {
+        name: 'Kochi',
+        addressLines: ['Second Floor, Keyhole Clinic', 'Metro Pillar No. 448, Edapally P.O.', 'Kochi, Kerala, India – 682024'],
+        phone: '+91 8878478488',
+      },
+      {
+        name: 'Bengaluru',
+        addressLines: ['First Floor, Eden by MH, New Diagonal Road', 'Opp. Traffic Police Station, 4th Block, Jayanagar', 'Bengaluru, Karnataka – 560011'],
+        phone: '+91 8008009043',
+      },
+    ] as { name: string; addressLines: string[]; phone: string }[],
   },
 
   /** Social links: add only verified profile URLs. */

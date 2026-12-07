@@ -12,7 +12,7 @@ export default function Treatments() {
   let idx = 0
   return (
     <>
-      <PageHero crumbs={[{ label: 'Treatments' }]} title={<>Expert care for <em className="text-gold-deep">every kind of smile.</em></>} intro="Explore personalised dental treatments designed around your oral health, comfort, and individual goals. All treatment content is proposed and awaiting clinic confirmation." />
+      <PageHero crumbs={[{ label: 'Treatments' }]} title={<>Expert care for <em className="text-gold-deep">every kind of smile.</em></>} intro="Explore personalised dental treatments designed around your oral health, comfort, and individual goals." />
       {treatmentCategories.map((cat) => {
         const list = treatments.filter((t) => t.category === cat.name)
         return (

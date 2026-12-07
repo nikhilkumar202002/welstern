@@ -25,7 +25,7 @@ export default function MobileBookingBar() {
           initial={{ y: 80 }} animate={{ y: 0 }} exit={{ y: 80 }} transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
           className="fixed inset-x-0 bottom-0 z-40 flex gap-2 border-t border-line bg-white/95 p-3 pb-[max(0.75rem,env(safe-area-inset-bottom))] backdrop-blur-md md:hidden"
         >
-          {phone && <a href={`tel:${phone}`} aria-label="Call the clinic" className="flex h-12 w-12 items-center justify-center rounded-sm border border-line text-forest"><Phone className="h-5 w-5" strokeWidth={1.4} /></a>}
+          {phone && <a href={`tel:${phone.replace(/\s/g, '')}`} aria-label="Call the clinic" className="flex h-12 w-12 items-center justify-center rounded-sm border border-line text-forest"><Phone className="h-5 w-5" strokeWidth={1.4} /></a>}
           {whatsapp && <a href={`https://wa.me/${whatsapp.replace(/\D/g, '')}`} aria-label="Message on WhatsApp" className="flex h-12 w-12 items-center justify-center rounded-sm border border-line text-forest"><MessageCircle className="h-5 w-5" strokeWidth={1.4} /></a>}
           <button type="button" onClick={() => openBooking()} className="flex h-12 flex-1 items-center justify-center gap-2 rounded-sm bg-forest text-[0.78rem] font-medium uppercase tracking-[0.16em] text-white">
             <CalendarDays aria-hidden className="h-4 w-4" strokeWidth={1.4} />

@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { siteConfig } from '../../data/siteConfig'
-import { treatments } from '../../data/treatments'
+import { treatmentCategories, treatments } from '../../data/treatments'
 import Logo from '../common/Logo'
-import Container from '../common/Container'
+
 
 const colTitle = 'text-[0.7rem] font-medium uppercase tracking-[0.22em] text-gold-light'
 const linkCls = 'link-underline text-[0.95rem] text-ivory/75 transition-colors hover:text-ivory'
@@ -11,15 +11,15 @@ export default function Footer() {
   const { contact, social, brand, divisions, legal } = siteConfig
   return (
     <footer className="bg-forest-deep text-ivory">
-      <Container className="pb-10 pt-20 md:pt-28">
+      <div className="w-full px-5 pb-10 pt-20 sm:px-8 md:pt-28 lg:px-[60px]">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-4">
+          <div className="lg:col-span-3">
             <Logo dark />
             {siteConfig.logo.isPlaceholder && <p className="mt-3 text-[0.68rem] uppercase tracking-[0.18em] text-ivory/40">Temporary wordmark · original logo to follow</p>}
-            <p className="mt-8 max-w-sm font-serif text-[1.45rem] leading-snug text-ivory/90">{brand.intro}</p>
+            <p className="mt-8 max-w-sm text-[1.0625rem] leading-normal text-ivory/80">{brand.intro}</p>
           </div>
 
-          <nav aria-label="Quick links" className="lg:col-span-2 lg:col-start-6">
+          <nav aria-label="Quick links" className="lg:col-span-2">
             <p className={colTitle}>Explore</p>
             <ul className="mt-6 space-y-3">
               {[...siteConfig.nav.slice(1), ...siteConfig.secondaryNav].map((n) => (
@@ -28,27 +28,35 @@ export default function Footer() {
             </ul>
           </nav>
 
-          <nav aria-label="Treatments" className="lg:col-span-3">
-            <p className={colTitle}>Treatments</p>
+          <nav aria-label="Our treatments" className="lg:col-span-2">
+            <p className={colTitle}>Our Treatments</p>
             <ul className="mt-6 space-y-3">
-              {treatments.map((t) => (
-                <li key={t.slug}><Link to={`/treatments/${t.slug}`} className={linkCls}>{t.name}</Link></li>
-              ))}
+              {treatmentCategories.map((c) => {
+                const first = treatments.find((t) => t.category === c.name)
+                return <li key={c.name}><Link to={first ? `/treatments/${first.slug}` : '/treatments'} className={linkCls}>{c.name}</Link></li>
+              })}
             </ul>
           </nav>
 
-          <div className="lg:col-span-2">
+          <div className="lg:col-span-5">
             <p className={colTitle}>Visit &amp; contact</p>
-            {contact.confirmed ? (
-              <address className="mt-6 space-y-3 not-italic text-ivory/75">
-                {contact.addressLines?.map((l) => <p key={l}>{l}</p>)}
-                {contact.phone && <p><a href={`tel:${contact.phone}`} className={linkCls}>{contact.phone}</a></p>}
-                {contact.email && <p><a href={`mailto:${contact.email}`} className={linkCls}>{contact.email}</a></p>}
-              </address>
-            ) : (
-              <div className="mt-6 space-y-3 text-[0.95rem] text-ivory/60">
-                <p>Clinic address, phone and email will appear here once confirmed.</p>
-                <Link to="/contact" className={linkCls}>Contact page</Link>
+            <div className="mt-6 grid gap-8 sm:grid-cols-2">
+              {contact.locations.map((loc) => (
+                <address key={loc.name} className="not-italic">
+                  <p className="font-serif text-[1.125rem] text-ivory">{loc.name}</p>
+                  <div className="mt-2 space-y-0.5 text-[0.875rem] leading-normal text-ivory/70">
+                    {loc.addressLines.map((l) => <p key={l}>{l}</p>)}
+                  </div>
+                  <p className="mt-3"><a href={`tel:${loc.phone.replace(/\s/g, '')}`} className={linkCls}>{loc.phone}</a></p>
+                </address>
+              ))}
+            </div>
+            {contact.hours && (
+              <div className="mt-8 border-t border-ivory/15 pt-6">
+                <p className={colTitle}>Working hours</p>
+                <div className="mt-3 space-y-1 text-[0.875rem] text-ivory/70">
+                  {contact.hours.map((h) => <p key={h}>{h}</p>)}
+                </div>
               </div>
             )}
             {social.length > 0 && (
@@ -74,7 +82,7 @@ export default function Footer() {
             {legal.map((l) => <Link key={l.to} to={l.to} className="link-underline hover:text-ivory">{l.label}</Link>)}
           </div>
         </div>
-      </Container>
+      </div>
     </footer>
   )
 }
