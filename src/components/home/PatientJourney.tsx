@@ -1,33 +1,69 @@
+import { ClipboardList, MessageCircle, Sparkles, Stethoscope, type LucideIcon } from 'lucide-react'
+import { useBooking } from '../../hooks/useBooking'
+import Button from '../common/Button'
 import Container from '../common/Container'
 import Reveal from '../common/Reveal'
 
-const steps = [
-  { t: 'Initial Consultation', d: 'A relaxed first conversation about your concerns, history and goals.' },
-  { t: 'Personalised Assessment', d: 'A careful examination, with findings explained clearly.' },
-  { t: 'Treatment Planning', d: 'Options presented side by side, with time to consider them.' },
-  { t: 'Treatment & Follow-up', d: 'Care delivered at your pace, with thoughtful aftercare.' },
+const steps: { icon: LucideIcon; t: string; d: string }[] = [
+  { icon: MessageCircle, t: 'Initial Consultation', d: 'A relaxed first conversation about your concerns, history and goals.' },
+  { icon: Stethoscope, t: 'Personalised Assessment', d: 'A careful examination, with findings explained clearly.' },
+  { icon: ClipboardList, t: 'Treatment Planning', d: 'Options presented side by side, with time to consider them.' },
+  { icon: Sparkles, t: 'Treatment & Follow-up', d: 'Care delivered at your pace, with thoughtful aftercare.' },
 ]
 
 export default function PatientJourney() {
+  const { openBooking } = useBooking()
+
   return (
     <section aria-labelledby="journey-title" className="section-y bg-white">
       <Container>
-        <Reveal className="mx-auto max-w-2xl text-center">
-          <h2 id="journey-title" className="text-display">A Thoughtful Journey <br /><em className="text-gold-deep">Towards Your Smile.</em></h2>
-        </Reveal>
+        {/* Heading row: title left, intro + CTA right */}
+        <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
+          <Reveal className="lg:col-span-6">
+            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Your patient journey</p>
+            <h2 id="journey-title" className="mt-4 text-display">
+              A Thoughtful Journey <br />
+              <span className="text-gold-deep">Towards Your Smile.</span>
+            </h2>
+          </Reveal>
+          <Reveal delay={0.08} className="lg:col-span-5 lg:col-start-8">
+            <p className="text-[1.0625rem] leading-normal text-muted">
+              Four clear steps, each explained before it begins, so you always know where you are and what comes next.
+            </p>
+            <Button className="mt-6" variant="outline" arrow onClick={() => openBooking()}>Start With a Consultation</Button>
+          </Reveal>
+        </div>
 
-        <ol className="relative mt-16 grid gap-0 lg:mt-24 lg:grid-cols-4 lg:gap-10">
-          <span aria-hidden className="absolute left-[7px] top-2 bottom-2 w-px bg-gold/50 lg:left-0 lg:right-0 lg:top-[7px] lg:bottom-auto lg:h-px lg:w-auto" />
-          {steps.map((s, i) => (
-            <Reveal as="li" key={s.t} delay={i * 0.1} className="relative pb-12 pl-12 last:pb-0 lg:pb-0 lg:pl-0 lg:pt-14">
-              <span aria-hidden className="absolute left-0 top-1 h-[15px] w-[15px] rounded-full border border-gold bg-white lg:top-0">
-                <span className="absolute inset-[4px] rounded-full bg-gold" />
-              </span>
-              <span className="font-serif text-5xl leading-none text-gold/80">0{i + 1}</span>
-              <h3 className="mt-4 font-serif text-[1.6rem] leading-tight text-forest">{s.t}</h3>
-              <p className="mt-3 max-w-xs text-[0.95rem] leading-relaxed text-muted">{s.d}</p>
-            </Reveal>
-          ))}
+        {/* Steps: connected timeline of cards */}
+        <ol className="relative mt-14 grid gap-4 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4 lg:gap-6">
+          {/* connector line through the step markers (desktop) */}
+          <span aria-hidden className="absolute left-[12.5%] right-[12.5%] top-[50px] hidden h-px bg-gold/40 lg:block" />
+
+          {steps.map(({ icon: Icon, t, d }, i) => {
+            const last = i === steps.length - 1
+            return (
+              <Reveal
+                as="li"
+                key={t}
+                delay={i * 0.08}
+                className={`relative flex flex-col rounded-md border p-6 md:p-7 ${last ? 'border-forest bg-forest text-ivory' : 'border-line bg-ivory text-forest'}`}
+              >
+                <div className="flex items-center justify-between">
+                  <span
+                    aria-hidden
+                    className={`relative z-10 flex h-11 w-11 items-center justify-center rounded-full ring-8 ${last ? 'bg-gold text-forest-deep ring-forest' : 'bg-white text-gold-deep ring-ivory'}`}
+                  >
+                    <Icon className="h-5 w-5" strokeWidth={1.4} />
+                  </span>
+                  <span aria-hidden className={`text-[0.75rem] font-medium tracking-[0.18em] ${last ? 'text-gold-light' : 'text-muted'}`}>
+                    Step {String(i + 1).padStart(2, '0')}
+                  </span>
+                </div>
+                <h3 className={`mt-8 font-serif text-[1.125rem] leading-tight ${last ? 'text-ivory' : 'text-forest'}`}>{t}</h3>
+                <p className={`mt-2 text-[0.875rem] leading-normal ${last ? 'text-ivory/70' : 'text-muted'}`}>{d}</p>
+              </Reveal>
+            )
+          })}
         </ol>
       </Container>
     </section>

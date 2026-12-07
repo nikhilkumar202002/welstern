@@ -14,7 +14,7 @@ export default function BrandPromise() {
       <div className="w-full px-5 sm:px-8 lg:px-[60px]">
         <ul className="grid divide-line sm:grid-cols-2 sm:divide-x lg:grid-cols-4">
           {values.map(({ icon: Icon, title, text }, i) => (
-            <Reveal as="li" key={title} delay={i * 0.06} className={`flex gap-5 border-line py-9 sm:px-8 lg:py-14 ${i > 0 ? 'border-t sm:border-t-0' : ''} ${i === 2 ? 'sm:border-t lg:border-t-0' : ''} ${i === 3 ? 'sm:border-t lg:border-t-0' : ''} ${i % 2 === 0 ? 'sm:pl-0 lg:pl-8' : ''} ${i === 0 ? 'lg:!pl-0' : ''} ${i === 3 ? 'lg:!pr-0' : ''}`}>
+            <Reveal as="li" key={title} delay={i * 0.06} className={`flex gap-5 border-line py-9 sm:px-8 lg:py-[50px] ${i > 0 ? 'border-t sm:border-t-0' : ''} ${i === 2 ? 'sm:border-t lg:border-t-0' : ''} ${i === 3 ? 'sm:border-t lg:border-t-0' : ''} ${i % 2 === 0 ? 'sm:pl-0 lg:pl-8' : ''} ${i === 0 ? 'lg:!pl-0' : ''} ${i === 3 ? 'lg:!pr-0' : ''}`}>
               <Icon aria-hidden className="h-6 w-6 shrink-0 text-gold" strokeWidth={1.1} />
               <div>
                 <h2 className="font-serif text-[1.125rem] leading-snug text-forest">{title}</h2>

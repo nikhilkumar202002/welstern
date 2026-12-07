@@ -1,15 +1,23 @@
 import { useId, useState } from 'react'
 import ArtFrame from './ArtFrame'
 
-type Props = { before?: string; after?: string; label: string }
+type Props = {
+  before?: string
+  after?: string
+  label: string
+  /** Tailwind aspect class for the comparison frame. */
+  aspect?: string
+  /** Show the caption as a chip over the image instead of below it. */
+  captionInside?: boolean
+}
 
 /** Accessible before/after comparison: keyboard and screen-reader operable via a native range input. */
-export default function BeforeAfter({ before, after, label }: Props) {
+export default function BeforeAfter({ before, after, label, aspect = 'aspect-[4/3]', captionInside = false }: Props) {
   const [pos, setPos] = useState(50)
   const id = useId()
   return (
     <figure>
-      <div className="relative aspect-[4/3] select-none overflow-hidden rounded-sm">
+      <div className={`relative ${aspect} select-none overflow-hidden rounded-md`}>
         <div className="absolute inset-0">
           {after ? <img src={after} alt={`After: ${label}`} className="h-full w-full object-cover" /> : <ArtFrame label="After image" note="Awaiting approval" tone="ivory" monogram={false} className="h-full" />}
         </div>
@@ -21,10 +29,13 @@ export default function BeforeAfter({ before, after, label }: Props) {
         </div>
         <span className="absolute left-4 top-4 bg-white/90 px-2 py-1 text-[0.65rem] uppercase tracking-[0.2em] text-forest">Before</span>
         <span className="absolute right-4 top-4 bg-white/90 px-2 py-1 text-[0.65rem] uppercase tracking-[0.2em] text-forest">After</span>
+        {captionInside && (
+          <span className="pointer-events-none absolute left-1/2 top-4 -translate-x-1/2 whitespace-nowrap rounded-sm bg-forest px-2 py-1 text-[0.65rem] uppercase tracking-[0.2em] text-ivory">{label}</span>
+        )}
         <label htmlFor={id} className="sr-only">Compare before and after: {label}</label>
         <input id={id} type="range" min={0} max={100} value={pos} onChange={(e) => setPos(Number(e.target.value))} className="absolute inset-0 h-full w-full cursor-ew-resize opacity-0" />
       </div>
-      <figcaption className="mt-4 text-[0.85rem] text-muted">{label}</figcaption>
+      {!captionInside && <figcaption className="mt-4 text-[0.85rem] text-muted">{label}</figcaption>}
     </figure>
   )
 }
