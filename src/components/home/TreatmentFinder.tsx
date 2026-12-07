@@ -38,7 +38,7 @@ export default function TreatmentFinder() {
                     <input type="radio" name="finder" value={o.id} checked={selected} onChange={() => setActive(o.id)} className="sr-only" />
                     <span className="flex items-center gap-5">
                       <span aria-hidden className={`h-px transition-all duration-500 ease-lux ${selected ? 'w-10 bg-gold' : 'w-4 bg-line group-hover:w-6 group-hover:bg-gold/60'}`} />
-                      <span className={`font-serif text-[1.45rem] leading-tight md:text-[1.75rem] ${selected ? 'italic' : ''}`}>{o.label}</span>
+                      <span className={`font-serif text-[1.45rem] leading-tight md:text-[1.75rem]`}>{o.label}</span>
                     </span>
                     <span aria-hidden className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${selected ? 'border-forest bg-forest text-white' : 'border-line text-transparent'}`}>
                       <Check className="h-3.5 w-3.5" strokeWidth={2} />

@@ -66,7 +66,7 @@ export default function MobileMenu({ open, onClose, onBook }: Props) {
                     </li>
                   ) : (
                     <li key={item.to} className="border-b border-line">
-                      <NavLink to={item.to} end onClick={onClose} className={({ isActive }) => `block py-4 font-serif text-[1.75rem] ${isActive ? 'italic text-gold-deep' : 'text-forest'}`}>
+                      <NavLink to={item.to} end onClick={onClose} className={({ isActive }) => `block py-4 font-serif text-[1.75rem] ${isActive ? 'text-gold-deep' : 'text-forest'}`}>
                         {item.label}
                       </NavLink>
                     </li>

@@ -30,7 +30,7 @@ export default function HeroSection() {
         <Container className="pb-20 pt-24 md:pb-28 lg:pb-32">
           <motion.h1 id="hero-title" className="max-w-4xl text-hero text-ivory" {...rise(0.22)}>
             Exceptional Care.
-            <span className="mt-1 block italic text-gold-light">Timeless Smiles.</span>
+            <span className="mt-1 block text-gold-light">Timeless Smiles.</span>
           </motion.h1>
           <motion.div className="mt-12 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6" {...rise(0.38)}>
             <Button variant="gold" arrow onClick={() => openBooking()}>Book Your Consultation</Button>

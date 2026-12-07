@@ -34,7 +34,7 @@ export default function TechnologySection() {
             <div className="grid grid-cols-[0.9fr_1.1fr] items-end gap-6">
               <ImageReveal image={images.technologyDetail} sizes="(min-width:1024px) 18vw, 45vw" className="aspect-square rounded-sm" />
               <div className="pb-1">
-                <p className="font-serif text-[1.35rem] italic leading-snug text-forest">Every instrument in service of a calmer, clearer visit.</p>
+                <p className="font-serif text-[1.35rem] leading-snug text-forest">Every instrument in service of a calmer, clearer visit.</p>
                 <PlaceholderTag className="mt-5">Equipment subject to confirmation</PlaceholderTag>
               </div>
             </div>

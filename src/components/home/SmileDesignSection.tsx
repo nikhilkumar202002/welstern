@@ -13,7 +13,7 @@ const steps = [
 export default function SmileDesignSection() {
   return (
     <section aria-labelledby="smile-title" className="relative overflow-hidden bg-forest text-ivory">
-      <div aria-hidden className="pointer-events-none absolute -right-[8vw] top-1/2 hidden -translate-y-1/2 select-none font-serif text-[36vw] italic leading-none text-white/[0.03] lg:block">W</div>
+      <div aria-hidden className="pointer-events-none absolute -right-[8vw] top-1/2 hidden -translate-y-1/2 select-none font-serif text-[36vw] leading-none text-white/[0.03] lg:block">W</div>
       <Container className="section-y relative grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
         <div className="relative order-2 lg:order-1 lg:col-span-5">
           <div aria-hidden className="absolute -left-4 -top-4 h-full w-full border border-gold-light/40 md:-left-6 md:-top-6" />
@@ -33,7 +33,7 @@ export default function SmileDesignSection() {
           <ol className="mt-12 grid gap-8 border-t border-ivory/15 pt-8 sm:grid-cols-3 sm:gap-6">
             {steps.map((s, i) => (
               <Reveal as="li" key={s.k} delay={i * 0.08}>
-                <span className="font-serif text-sm italic text-gold-light">0{i + 1}</span>
+                <span className="font-serif text-sm text-gold-light">0{i + 1}</span>
                 <h3 className="mt-2 font-serif text-2xl text-ivory">{s.k}</h3>
                 <p className="mt-2 text-[0.92rem] leading-relaxed text-ivory/70">{s.t}</p>
               </Reveal>

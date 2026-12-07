@@ -23,7 +23,7 @@ export default function PatientJourney() {
               <span aria-hidden className="absolute left-0 top-1 h-[15px] w-[15px] rounded-full border border-gold bg-white lg:top-0">
                 <span className="absolute inset-[4px] rounded-full bg-gold" />
               </span>
-              <span className="font-serif text-5xl italic leading-none text-gold/80">0{i + 1}</span>
+              <span className="font-serif text-5xl leading-none text-gold/80">0{i + 1}</span>
               <h3 className="mt-4 font-serif text-[1.6rem] leading-tight text-forest">{s.t}</h3>
               <p className="mt-3 max-w-xs text-[0.95rem] leading-relaxed text-muted">{s.d}</p>
             </Reveal>

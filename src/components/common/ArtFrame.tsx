@@ -25,14 +25,14 @@ export default function ArtFrame({ label, note = 'Photography to follow', tone =
     <div role="img" aria-label={`Placeholder: ${label}. ${note}.`} className={`relative isolate overflow-hidden ${tones[tone]} ${className}`}>
       <div aria-hidden className={`absolute inset-3 border ${dark ? 'border-gold-light/30' : 'border-gold/35'} md:inset-4`} />
       {monogram && (
-        <span aria-hidden className={`pointer-events-none absolute -bottom-[0.18em] -right-[0.04em] select-none font-serif italic leading-none ${dark ? 'text-white/[0.05]' : 'text-forest/[0.05]'}`} style={{ fontSize: 'min(70vw, 22rem)' }}>
+        <span aria-hidden className={`pointer-events-none absolute -bottom-[0.18em] -right-[0.04em] select-none font-serif leading-none ${dark ? 'text-white/[0.05]' : 'text-forest/[0.05]'}`} style={{ fontSize: 'min(70vw, 22rem)' }}>
           W
         </span>
       )}
       <div className="absolute inset-x-6 bottom-6 flex items-end justify-between gap-4 md:inset-x-8 md:bottom-8">
         <div>
           <p className={`text-[0.68rem] font-medium uppercase tracking-[0.22em] ${dark ? 'text-gold-light' : 'text-gold-deep'}`}>{note}</p>
-          <p className={`mt-1.5 font-serif text-lg italic leading-snug ${dark ? 'text-ivory/85' : 'text-forest/80'}`}>{label}</p>
+          <p className={`mt-1.5 font-serif text-lg leading-snug ${dark ? 'text-ivory/85' : 'text-forest/80'}`}>{label}</p>
         </div>
         <ImageIcon aria-hidden className={`h-4 w-4 shrink-0 ${dark ? 'text-gold-light/60' : 'text-gold/70'}`} strokeWidth={1.2} />
       </div>

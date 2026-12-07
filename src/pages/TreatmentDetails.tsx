@@ -39,7 +39,7 @@ export default function TreatmentDetails() {
             <h2 className="mt-12 font-sans text-[0.75rem] font-medium uppercase tracking-[0.22em] text-gold-deep">What your consultation includes</h2>
             <ul className="mt-4 border-t border-line">
               {t.considerations.map((c, i) => (
-                <li key={c} className="flex gap-5 border-b border-line py-5"><span className="font-serif italic text-gold-deep">0{i + 1}</span><span className="text-ink/85">{c}</span></li>
+                <li key={c} className="flex gap-5 border-b border-line py-5"><span className="font-serif text-gold-deep">0{i + 1}</span><span className="text-ink/85">{c}</span></li>
               ))}
             </ul>
             <p className="mt-8 text-[0.85rem] text-muted">Suitability and outcomes vary from person to person. Your dentist will discuss your individual situation, any risks and alternatives before you decide.</p>

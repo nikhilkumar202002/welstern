@@ -1,5 +1,4 @@
 @import '@fontsource-variable/google-sans';
-@import '@fontsource-variable/google-sans/wght-italic.css';
 @import '@fontsource-variable/inter';
 
 @import 'lenis/dist/lenis.css';
@@ -17,6 +16,8 @@
     overflow-x: hidden;
   }
   h1, h2, h3, h4 { @apply font-serif font-normal text-forest; }
+  /* No italic styling anywhere: <em> keeps its colour accent only */
+  em, i, cite { font-style: normal; }
   ::selection { background: #D8C49B; color: #092C25; }
   :focus-visible { outline: 2px solid #B89B5E; outline-offset: 3px; border-radius: 2px; }
   @media (prefers-reduced-motion: reduce) {

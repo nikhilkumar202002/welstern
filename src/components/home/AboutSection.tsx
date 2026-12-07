@@ -35,7 +35,7 @@ export default function AboutSection() {
           <ol className="mt-12 border-t border-line">
             {points.map((p, i) => (
               <Reveal as="li" key={p.title} delay={i * 0.08} className="grid grid-cols-[3rem_1fr] gap-4 border-b border-line py-6">
-                <span className="font-serif text-lg italic text-gold-deep">0{i + 1}</span>
+                <span className="font-serif text-lg text-gold-deep">0{i + 1}</span>
                 <div>
                   <h3 className="font-sans text-[1rem] font-medium text-forest">{p.title}</h3>
                   <p className="mt-1.5 text-[0.95rem] text-muted">{p.text}</p>

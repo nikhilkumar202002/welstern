@@ -18,7 +18,7 @@ export default function SmileGallery() {
           <p className="mt-8 text-muted">This space is reserved for genuine patient stories and before-and-after images, shared only with each patient’s explicit consent.</p>
           <PlaceholderTag className="mt-8">Awaiting verified stories &amp; images</PlaceholderTag>
           <blockquote className="mt-10 border-l border-gold pl-6">
-            <p className="font-serif text-2xl italic leading-snug text-forest/50">A verified patient testimonial will appear here.</p>
+            <p className="font-serif text-2xl leading-snug text-forest/50">A verified patient testimonial will appear here.</p>
             <footer className="mt-3 text-[0.75rem] uppercase tracking-[0.2em] text-muted">Patient name · Treatment</footer>
           </blockquote>
         </Reveal>
