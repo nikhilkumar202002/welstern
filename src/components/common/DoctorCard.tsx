@@ -8,7 +8,7 @@ export default function DoctorCard({ doctor, index }: { doctor: Doctor; index: n
     <article className="group">
       <div className="aspect-[3/4] overflow-hidden rounded-sm">
         {doctor.portrait ? (
-          <img src={doctor.portrait} alt={`Portrait of ${doctor.name}`} loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-lux group-hover:scale-[1.03]" />
+          <img src={doctor.portrait} alt={doctor.name ? `Portrait of ${doctor.name}` : `Portrait of a ${doctor.specialisation ?? 'dental'} specialist`} loading="lazy" decoding="async" className="h-full w-full object-cover object-top transition-transform duration-700 ease-lux group-hover:scale-[1.03]" />
         ) : (
           <ArtFrame label="Specialist portrait" note="Portrait to follow" tone={index === 1 ? 'sage' : 'beige'} className="h-full" />
         )}

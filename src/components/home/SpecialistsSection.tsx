@@ -10,11 +10,15 @@ export default function SpecialistsSection() {
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-6">
-            <h2 id="team-title" className="text-display">Expertise with <br /><em className="text-gold-deep">a Personal Touch.</em></h2>
+            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Our specialists</p>
+            <h2 id="team-title" className="mt-4 text-display">
+              Expertise with <br />
+              <span className="text-gold-deep">a Personal Touch.</span>
+            </h2>
           </Reveal>
-          <Reveal delay={0.1} className="lg:col-span-4 lg:col-start-9">
-            <p className="text-muted">Our specialists will be introduced here with their portraits, qualifications and areas of focus once profiles have been confirmed.</p>
-            <Button variant="text" to="/specialists" arrow className="mt-4">Meet the Team</Button>
+          <Reveal delay={0.1} className="lg:col-span-5 lg:col-start-8">
+            <p className="text-[1.0625rem] leading-normal text-muted">Our specialists will be introduced here with their portraits, qualifications and areas of focus once profiles have been confirmed.</p>
+            <Button variant="text" to="/specialists" arrow className="mt-3 !min-h-0">Meet the Team</Button>
           </Reveal>
         </div>
         <ul className="mt-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-10">
