@@ -19,7 +19,7 @@ export default function Treatments() {
           <section key={cat.name} aria-labelledby={`cat-${cat.name}`} className="border-b border-line bg-white py-16 md:py-24">
             <Container className="grid gap-10 lg:grid-cols-12">
               <Reveal className="lg:col-span-3">
-                <h2 id={`cat-${cat.name}`} className="font-serif text-4xl text-forest">{cat.name}</h2>
+                <h2 id={`cat-${cat.name}`} className="text-display text-forest">{cat.name}</h2>
                 <p className="mt-3 text-muted">{cat.description}</p>
               </Reveal>
               <ul className="grid gap-12 md:grid-cols-2 lg:col-span-9 lg:grid-cols-3">

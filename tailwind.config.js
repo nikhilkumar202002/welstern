@@ -14,12 +14,15 @@ export default {
         line: '#E4E5DF',
       },
       fontFamily: {
-        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
-        sans: ['"DM Sans Variable"', '"DM Sans"', 'system-ui', 'sans-serif'],
+        // Headings: Google Sans · Body: Inter
+        serif: ['"Google Sans Variable"', '"Google Sans"', 'system-ui', 'sans-serif'],
+        heading: ['"Google Sans Variable"', '"Google Sans"', 'system-ui', 'sans-serif'],
+        sans: ['"Inter Variable"', 'Inter', 'system-ui', 'sans-serif'],
       },
       fontSize: {
-        hero: ['clamp(2.9rem, 1.2rem + 5.4vw, 6rem)', { lineHeight: '0.98', letterSpacing: '-0.015em' }],
-        display: ['clamp(2.35rem, 1.3rem + 3vw, 4rem)', { lineHeight: '1.04', letterSpacing: '-0.01em' }],
+        hero: ['clamp(2.9rem, 1.2rem + 5.4vw, 6rem)', { lineHeight: '1.04', letterSpacing: '-0.02em' }],
+        // Section headings (everything except the hero): fixed 35px
+        display: ['2.1875rem', { lineHeight: '1.2', letterSpacing: '-0.01em' }],
         title: ['clamp(1.5rem, 1.2rem + 0.8vw, 1.875rem)', { lineHeight: '1.15' }],
         eyebrow: ['0.75rem', { lineHeight: '1', letterSpacing: '0.24em' }],
       },

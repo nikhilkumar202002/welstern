@@ -55,7 +55,7 @@ export default function AppointmentModal({ open, onClose, treatment }: Props) {
             <button type="button" onClick={onClose} aria-label="Close consultation form" className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full text-forest hover:bg-beige md:right-6 md:top-6">
               <X className="h-5 w-5" strokeWidth={1.4} />
             </button>
-            <h2 id="booking-title" className="pr-10 font-serif text-4xl text-forest md:text-5xl">Request a consultation</h2>
+            <h2 id="booking-title" className="pr-10 text-display text-forest">Request a consultation</h2>
             <p className="mb-8 mt-3 max-w-lg text-muted">Share a few details and our team will be in touch to find a time that suits you.</p>
             <AppointmentForm defaultTreatment={treatment} onDone={onClose} />
           </motion.div>

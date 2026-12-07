@@ -36,7 +36,7 @@ export default function Contact() {
             </dl>
           </Reveal>
           <Reveal delay={0.08} className="rounded-sm bg-ivory p-6 sm:p-10 lg:col-span-7 lg:col-start-6 lg:p-12">
-            <h2 className="mb-8 font-serif text-4xl text-forest">Request a consultation</h2>
+            <h2 className="mb-8 text-display text-forest">Request a consultation</h2>
             <AppointmentForm />
           </Reveal>
         </Container>
