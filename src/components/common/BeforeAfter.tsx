@@ -9,10 +9,12 @@ type Props = {
   aspect?: string
   /** Show the caption as a chip over the image instead of below it. */
   captionInside?: boolean
+  /** Extra classes for the before image (e.g. a filter for illustrative demos). */
+  beforeClassName?: string
 }
 
 /** Accessible before/after comparison: keyboard and screen-reader operable via a native range input. */
-export default function BeforeAfter({ before, after, label, aspect = 'aspect-[4/3]', captionInside = false }: Props) {
+export default function BeforeAfter({ before, after, label, aspect = 'aspect-[4/3]', captionInside = false, beforeClassName = '' }: Props) {
   const [pos, setPos] = useState(50)
   const id = useId()
   return (
@@ -22,7 +24,7 @@ export default function BeforeAfter({ before, after, label, aspect = 'aspect-[4/
           {after ? <img src={after} alt={`After: ${label}`} className="h-full w-full object-cover" /> : <ArtFrame label="After image" note="Awaiting approval" tone="ivory" monogram={false} className="h-full" />}
         </div>
         <div className="absolute inset-0" style={{ clipPath: `inset(0 ${100 - pos}% 0 0)` }}>
-          {before ? <img src={before} alt={`Before: ${label}`} className="h-full w-full object-cover" /> : <ArtFrame label="Before image" note="Awaiting approval" tone="sage" monogram={false} className="h-full" />}
+          {before ? <img src={before} alt={`Before: ${label}`} className={`h-full w-full object-cover ${beforeClassName}`} /> : <ArtFrame label="Before image" note="Awaiting approval" tone="sage" monogram={false} className="h-full" />}
         </div>
         <div aria-hidden className="pointer-events-none absolute inset-y-0 w-px bg-white shadow-[0_0_0_1px_rgba(18,61,52,0.15)]" style={{ left: `${pos}%` }}>
           <span className="absolute left-1/2 top-1/2 flex h-11 w-11 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full border border-gold bg-white font-serif text-forest">‹›</span>

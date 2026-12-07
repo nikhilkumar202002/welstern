@@ -1,5 +1,3 @@
-import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
 import type { Doctor } from '../../data/doctors'
 import ArtFrame from './ArtFrame'
 
@@ -17,10 +15,6 @@ export default function DoctorCard({ doctor, index }: { doctor: Doctor; index: n
         <h3 className="text-title text-forest">{doctor.name ?? 'Specialist name'}</h3>
         <p className="mt-1 text-[0.95rem] text-muted">{doctor.designation ?? 'Designation & qualifications'}</p>
         <p className="mt-3 border-t border-line pt-3 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-gold-deep">{doctor.specialisation}</p>
-        <Link to="/specialists" className="mt-4 inline-flex items-center gap-2 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-forest hover:text-gold-deep">
-          <span className="link-underline pb-0.5">View profile</span>
-          <ArrowRight aria-hidden className="h-3.5 w-3.5" strokeWidth={1.4} />
-        </Link>
       </div>
     </article>
   )

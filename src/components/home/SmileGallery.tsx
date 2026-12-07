@@ -8,6 +8,17 @@ import Reveal from '../common/Reveal'
  * Prepared for verified testimonials and consented before/after images only.
  * Until real assets are approved, the comparisons show labelled art frames.
  */
+/**
+ * TEMPORARY ILLUSTRATIONS: Unsplash stock portraits. The "before" side is the same
+ * photo with a warm, dull filter. These are NOT real patient results; replace with
+ * consented clinical before/after photographs before launch.
+ */
+const cases = [
+  { label: 'Case 01', src: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=900&h=1125&fit=crop&crop=faces&q=80&auto=format' },
+  { label: 'Case 02', src: 'https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=900&h=1125&fit=crop&crop=faces&q=80&auto=format' },
+]
+const beforeLook = '[filter:sepia(0.45)_saturate(0.8)_brightness(0.92)_contrast(0.95)]'
+
 export default function SmileGallery() {
   if (!siteConfig.features.smileGallery) return null
   return (
@@ -32,10 +43,10 @@ export default function SmileGallery() {
         {/* Content row: two comparisons + testimonial, equal height */}
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:mt-16 lg:grid-cols-12 lg:gap-8">
           <Reveal className="lg:col-span-4">
-            <BeforeAfter label="Case 01" aspect="aspect-[4/5]" captionInside />
+            <BeforeAfter label={cases[0].label} before={cases[0].src} after={cases[0].src} beforeClassName={beforeLook} aspect="aspect-[4/5]" captionInside />
           </Reveal>
           <Reveal delay={0.08} className="lg:col-span-4">
-            <BeforeAfter label="Case 02" aspect="aspect-[4/5]" captionInside />
+            <BeforeAfter label={cases[1].label} before={cases[1].src} after={cases[1].src} beforeClassName={beforeLook} aspect="aspect-[4/5]" captionInside />
           </Reveal>
 
           <Reveal delay={0.16} className="md:col-span-2 lg:col-span-4">

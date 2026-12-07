@@ -29,7 +29,6 @@ export default function MegaMenu({ id, onNavigate }: Props) {
           {treatmentCategories.map((cat) => (
             <div key={cat.name}>
               <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-gold-deep">{cat.name}</p>
-              <p className="mt-1 text-[0.85rem] text-muted">{cat.description}</p>
               <ul className="mt-4 space-y-2.5">
                 {treatments.filter((t) => t.category === cat.name).map((t) => (
                   <li key={t.slug}>
