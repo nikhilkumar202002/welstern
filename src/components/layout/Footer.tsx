@@ -1,0 +1,80 @@
+import { Link } from 'react-router-dom'
+import { siteConfig } from '../../data/siteConfig'
+import { treatments } from '../../data/treatments'
+import Logo from '../common/Logo'
+import Container from '../common/Container'
+
+const colTitle = 'text-[0.7rem] font-medium uppercase tracking-[0.22em] text-gold-light'
+const linkCls = 'link-underline text-[0.95rem] text-ivory/75 transition-colors hover:text-ivory'
+
+export default function Footer() {
+  const { contact, social, brand, divisions, legal } = siteConfig
+  return (
+    <footer className="bg-forest-deep text-ivory">
+      <Container className="pb-10 pt-20 md:pt-28">
+        <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
+          <div className="lg:col-span-4">
+            <Logo dark />
+            {siteConfig.logo.isPlaceholder && <p className="mt-3 text-[0.68rem] uppercase tracking-[0.18em] text-ivory/40">Temporary wordmark · original logo to follow</p>}
+            <p className="mt-8 max-w-sm font-serif text-[1.45rem] leading-snug text-ivory/90">{brand.intro}</p>
+          </div>
+
+          <nav aria-label="Quick links" className="lg:col-span-2 lg:col-start-6">
+            <p className={colTitle}>Explore</p>
+            <ul className="mt-6 space-y-3">
+              {[...siteConfig.nav.slice(1), ...siteConfig.secondaryNav].map((n) => (
+                <li key={n.to}><Link to={n.to} className={linkCls}>{n.label}</Link></li>
+              ))}
+            </ul>
+          </nav>
+
+          <nav aria-label="Treatments" className="lg:col-span-3">
+            <p className={colTitle}>Treatments</p>
+            <ul className="mt-6 space-y-3">
+              {treatments.map((t) => (
+                <li key={t.slug}><Link to={`/treatments/${t.slug}`} className={linkCls}>{t.name}</Link></li>
+              ))}
+            </ul>
+          </nav>
+
+          <div className="lg:col-span-2">
+            <p className={colTitle}>Visit &amp; contact</p>
+            {contact.confirmed ? (
+              <address className="mt-6 space-y-3 not-italic text-ivory/75">
+                {contact.addressLines?.map((l) => <p key={l}>{l}</p>)}
+                {contact.phone && <p><a href={`tel:${contact.phone}`} className={linkCls}>{contact.phone}</a></p>}
+                {contact.email && <p><a href={`mailto:${contact.email}`} className={linkCls}>{contact.email}</a></p>}
+              </address>
+            ) : (
+              <div className="mt-6 space-y-3 text-[0.95rem] text-ivory/60">
+                <p>Clinic address, phone and email will appear here once confirmed.</p>
+                <Link to="/contact" className={linkCls}>Contact page</Link>
+              </div>
+            )}
+            {social.length > 0 && (
+              <ul className="mt-8 flex gap-5">
+                {social.map((s) => <li key={s.href}><a href={s.href} className={linkCls} rel="noopener noreferrer" target="_blank">{s.label}</a></li>)}
+              </ul>
+            )}
+          </div>
+        </div>
+
+        <div className="mt-20 flex flex-col items-start justify-between gap-6 border-t border-ivory/15 pt-8 md:flex-row md:items-center">
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.72rem] uppercase tracking-[0.22em]">
+            <span className="text-ivory/50">A Weltstern company ·</span>
+            {divisions.map((d, i) => (
+              <span key={d.label} className="flex items-center gap-3">
+                {i > 0 && <span aria-hidden className="text-ivory/25">|</span>}
+                <span className={d.current ? 'text-gold-light' : 'text-ivory/50'} aria-current={d.current ? 'true' : undefined}>{d.label}</span>
+              </span>
+            ))}
+          </p>
+          <div className="flex flex-wrap items-center gap-6 text-[0.8rem] text-ivory/55">
+            <span>© {new Date().getFullYear()} {brand.name}</span>
+            {legal.map((l) => <Link key={l.to} to={l.to} className="link-underline hover:text-ivory">{l.label}</Link>)}
+          </div>
+        </div>
+      </Container>
+    </footer>
+  )
+}

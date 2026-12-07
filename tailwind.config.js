@@ -1,0 +1,32 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    screens: { sm: '640px', md: '768px', lg: '1024px', xl: '1280px', '2xl': '1440px' },
+    extend: {
+      colors: {
+        forest: { DEFAULT: '#123D34', deep: '#092C25', sage: '#527467', mist: '#DCE4DF' },
+        gold: { DEFAULT: '#B89B5E', light: '#D8C49B', deep: '#7A6434' },
+        ivory: '#F8F6F0',
+        beige: '#EFECE4',
+        ink: '#242824',
+        muted: '#62685F',
+        line: '#E4E5DF',
+      },
+      fontFamily: {
+        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+        sans: ['"DM Sans Variable"', '"DM Sans"', 'system-ui', 'sans-serif'],
+      },
+      fontSize: {
+        hero: ['clamp(2.9rem, 1.2rem + 5.4vw, 6rem)', { lineHeight: '0.98', letterSpacing: '-0.015em' }],
+        display: ['clamp(2.35rem, 1.3rem + 3vw, 4rem)', { lineHeight: '1.04', letterSpacing: '-0.01em' }],
+        title: ['clamp(1.5rem, 1.2rem + 0.8vw, 1.875rem)', { lineHeight: '1.15' }],
+        eyebrow: ['0.75rem', { lineHeight: '1', letterSpacing: '0.24em' }],
+      },
+      maxWidth: { site: '1440px', inner: '1280px' },
+      borderRadius: { sm: '4px', DEFAULT: '6px', md: '10px', lg: '16px' },
+      transitionTimingFunction: { lux: 'cubic-bezier(0.22, 1, 0.36, 1)' },
+    },
+  },
+  plugins: [],
+}
