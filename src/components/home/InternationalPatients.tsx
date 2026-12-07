@@ -3,7 +3,6 @@ import Button from '../common/Button'
 import Container from '../common/Container'
 import ParallaxImage from '../common/ParallaxImage'
 import { images } from '../../data/images'
-import PlaceholderTag from '../common/PlaceholderTag'
 import Reveal from '../common/Reveal'
 
 const items = [
@@ -31,7 +30,6 @@ export default function InternationalPatients() {
           </ul>
           <div className="mt-10 flex flex-wrap items-center gap-6">
             <Button variant="outline" to="/international-patients" arrow>Plan Your Visit</Button>
-            <PlaceholderTag>Service to be confirmed</PlaceholderTag>
           </div>
         </Reveal>
         <Reveal className="lg:order-1 lg:col-span-5">

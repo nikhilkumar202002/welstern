@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
 import type { Doctor } from '../../data/doctors'
 import ArtFrame from './ArtFrame'
-import PlaceholderTag from './PlaceholderTag'
 
 export default function DoctorCard({ doctor, index }: { doctor: Doctor; index: number }) {
   return (
@@ -15,8 +14,7 @@ export default function DoctorCard({ doctor, index }: { doctor: Doctor; index: n
         )}
       </div>
       <div className="mt-6">
-        {doctor.isPlaceholder && <PlaceholderTag>Profile awaiting details</PlaceholderTag>}
-        <h3 className="mt-4 text-title text-forest">{doctor.name ?? 'Specialist name'}</h3>
+        <h3 className="text-title text-forest">{doctor.name ?? 'Specialist name'}</h3>
         <p className="mt-1 text-[0.95rem] text-muted">{doctor.designation ?? 'Designation & qualifications'}</p>
         <p className="mt-3 border-t border-line pt-3 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-gold-deep">{doctor.specialisation}</p>
         <Link to="/specialists" className="mt-4 inline-flex items-center gap-2 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-forest hover:text-gold-deep">

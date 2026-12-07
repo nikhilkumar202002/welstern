@@ -18,7 +18,6 @@ export default function SmileDesignSection() {
         <div className="relative order-2 lg:order-1 lg:col-span-5">
           <div aria-hidden className="absolute -left-4 -top-4 h-full w-full border border-gold-light/40 md:-left-6 md:-top-6" />
           <ParallaxImage image={images.smileDetail} sizes="(min-width:1024px) 38vw, 100vw" strength={14} className="relative aspect-square rounded-sm" />
-          <p className="mt-5 text-[0.68rem] uppercase tracking-[0.22em] text-ivory/55">Shade selection · smile consultation</p>
         </div>
 
         <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">
