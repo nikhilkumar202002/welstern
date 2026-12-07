@@ -1,1 +1,22 @@
+# Dependencies
 node_modules
+
+# Build output and archives
+dist
+*.zip
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Logs and local env
+*.log
+.env
+.env.*
+!.env.example
