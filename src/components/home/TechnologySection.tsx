@@ -24,7 +24,7 @@ export default function TechnologySection() {
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">
             <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-light">Technology &amp; technique</p>
-            <h2 id="tech-title" className="mt-4 text-display leading-[1.1] text-ivory">
+            <h2 id="tech-title" className="mt-4 text-display text-ivory">
               Modern Dentistry. <br className="hidden sm:block" />
               <span className="text-gold-light">Thoughtfully Delivered.</span>
             </h2>

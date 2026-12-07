@@ -26,7 +26,6 @@ export default function TreatmentsSection() {
             </Reveal>
           ))}
         </ul>
-        <p className="mt-20 text-[0.78rem] text-muted lg:mt-28">Treatment list proposed for the preview · subject to clinic confirmation.</p>
       </Container>
     </section>
   )

@@ -21,8 +21,8 @@ export default {
       },
       fontSize: {
         hero: ['clamp(2.9rem, 1.2rem + 5.4vw, 6rem)', { lineHeight: '1.04', letterSpacing: '-0.02em' }],
-        // Section headings (everything except the hero): fixed 35px
-        display: ['2.1875rem', { lineHeight: '1.2', letterSpacing: '-0.01em' }],
+        // Section headings (every section except the hero): fixed 40px
+        display: ['2.5rem', { lineHeight: '1.1', letterSpacing: '-0.01em' }],
         title: ['clamp(1.5rem, 1.2rem + 0.8vw, 1.875rem)', { lineHeight: '1.15' }],
         eyebrow: ['0.75rem', { lineHeight: '1', letterSpacing: '0.24em' }],
       },

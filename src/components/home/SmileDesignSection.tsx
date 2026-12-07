@@ -23,7 +23,8 @@ export default function SmileDesignSection() {
         <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">
           <Reveal>
             <h2 id="smile-title" className="text-display text-ivory">
-              Your Smile.<br />Your Individuality.<br /><em className="text-gold-light">Our Attention to Detail.</em>
+              <span className="md:block md:whitespace-nowrap lg:whitespace-normal xl:whitespace-nowrap">Your Smile. Your Individuality.</span>{' '}
+              <em className="text-gold-light md:block md:whitespace-nowrap lg:whitespace-normal xl:whitespace-nowrap">Our Attention to Detail.</em>
             </h2>
             <p className="mt-8 max-w-xl text-[1.0625rem] leading-relaxed text-ivory/80">
               Personalised smile planning is a collaborative process. Rather than a single standard result, we look at what makes your smile yours, and explore options that respect your natural features and your wishes.
