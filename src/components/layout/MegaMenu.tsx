@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
-import { treatmentCategories, treatments } from '../../data/treatments'
+import { treatments } from '../../data/treatments'
 import { images } from '../../data/images'
 import Container from '../common/Container'
 
@@ -25,28 +25,22 @@ export default function MegaMenu({ id, onNavigate }: Props) {
             <ArrowRight aria-hidden className="h-3.5 w-3.5" strokeWidth={1.4} />
           </Link>
         </div>
-        <div className="col-span-6 grid grid-cols-2 gap-x-10 gap-y-9">
-          {treatmentCategories.map((cat) => (
-            <div key={cat.name}>
-              <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em] text-gold-deep">{cat.name}</p>
-              <ul className="mt-4 space-y-2.5">
-                {treatments.filter((t) => t.category === cat.name).map((t) => (
-                  <li key={t.slug}>
-                    <Link to={`/treatments/${t.slug}`} onClick={onNavigate} className="font-serif text-[1.3rem] leading-tight text-forest transition-colors hover:text-gold-deep">
-                      {t.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
+        <ul className="col-span-6 grid grid-cols-2 content-start gap-x-10 gap-y-7">
+          {treatments.map((t) => (
+            <li key={t.slug}>
+              <Link to={`/treatments/${t.slug}`} onClick={onNavigate} className="group block">
+                <span className="font-serif text-[1.3rem] leading-tight text-forest transition-colors group-hover:text-gold-deep">{t.name}</span>
+                <span className="mt-1 block text-[0.85rem] leading-snug text-muted">{t.short}</span>
+              </Link>
+            </li>
           ))}
-        </div>
-        <Link to="/treatments/digital-smile-design" onClick={onNavigate} className="group col-span-3 block">
+        </ul>
+        <Link to="/treatments/cosmetic-dentistry" onClick={onNavigate} className="group col-span-3 block">
           <div className="aspect-[4/5] overflow-hidden rounded-sm">
-            <img src={images.tVeneers.src} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-lux group-hover:scale-[1.04]" />
+            <img src={images.sCosmetic.src} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-lux group-hover:scale-[1.04]" />
           </div>
           <p className="mt-4 text-[0.68rem] font-medium uppercase tracking-[0.2em] text-muted">Featured</p>
-          <p className="mt-1 font-serif text-xl text-forest">Digital Smile Design</p>
+          <p className="mt-1 font-serif text-xl text-forest">Cosmetic Dentistry</p>
         </Link>
       </Container>
     </motion.div>

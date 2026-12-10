@@ -18,7 +18,7 @@ type Props = {
 }
 
 const base =
-  'group inline-flex whitespace-nowrap items-center justify-center gap-3 font-sans text-[0.78rem] font-medium uppercase tracking-[0.16em] transition-all duration-300 ease-lux disabled:cursor-not-allowed disabled:opacity-60'
+  'group inline-flex whitespace-nowrap items-center justify-center gap-3 font-sans text-[0.78rem] font-semibold uppercase tracking-normal transition-all duration-300 ease-lux disabled:cursor-not-allowed disabled:opacity-60'
 
 const variants: Record<Variant, string> = {
   primary: 'min-h-[52px] rounded-sm bg-forest px-7 text-white hover:bg-forest-deep',

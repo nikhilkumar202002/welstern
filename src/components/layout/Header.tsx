@@ -37,21 +37,21 @@ export default function Header() {
       <a href="#main" className="sr-only z-[90] rounded-sm bg-forest px-4 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
 
       {/* Slim top bar: scrolls away naturally */}
-      <div className="hidden border-b border-gold/20 bg-forest-deep text-ivory/80 lg:block">
-        <Container className="flex h-10 items-center justify-between text-[0.72rem]">
+      <div className="hidden border-b border-gold/30 bg-forest-deep text-ivory lg:block">
+        <Container className="flex h-11 items-center justify-between text-[0.8rem] font-medium">
           <p className="flex items-center gap-4 uppercase">
             <span className="text-gold-light">Weltstern</span>
-            <span aria-hidden className="h-3 w-px bg-ivory/25" />
+            <span aria-hidden className="h-3 w-px bg-ivory/40" />
             <span className="flex gap-3">
               {siteConfig.divisions.map((d) => (
-                <span key={d.label} className={d.current ? 'text-ivory' : 'text-ivory/50'} aria-current={d.current ? 'true' : undefined}>{d.label}</span>
+                <span key={d.label} className={d.current ? 'text-ivory' : 'text-ivory/75'} aria-current={d.current ? 'true' : undefined}>{d.label}</span>
               ))}
             </span>
           </p>
           <div className="flex items-center gap-6 uppercase">
             {siteConfig.contact.locations.map((loc) => (
               <a key={loc.name} href={`tel:${loc.phone.replace(/\s/g, '')}`} className="hidden hover:text-gold-light lg:inline">
-                <span className="text-ivory/50">{loc.name}</span> {loc.phone}
+                <span className="text-gold-light">{loc.name}</span> {loc.phone}
               </a>
             ))}
             <Link to="/contact" className="link-underline hover:text-gold-light">Patient assistance</Link>

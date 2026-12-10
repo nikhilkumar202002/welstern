@@ -23,8 +23,7 @@ export default function TreatmentCard({ treatment, index }: Props) {
       </div>
       <div className="mt-6 flex items-start justify-between gap-6 border-t border-line pt-5">
         <div>
-          <p className="text-[0.68rem] font-medium uppercase tracking-[0.2em] text-muted">{treatment.category}</p>
-          <h3 className="mt-2 text-title text-forest">{treatment.name}</h3>
+          <h3 className="text-title text-forest">{treatment.name}</h3>
           <p className="mt-2 max-w-sm text-[0.95rem] leading-relaxed text-muted">{treatment.short}</p>
         </div>
         <span aria-hidden className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-line text-forest transition-all duration-300 ease-lux group-hover:border-forest group-hover:bg-forest group-hover:text-white">

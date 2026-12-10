@@ -33,7 +33,7 @@ export default function InternationalPatients() {
           </div>
         </Reveal>
         <Reveal className="lg:order-1 lg:col-span-5">
-          <ParallaxImage image={images.internationalPortrait} sizes="(min-width:1024px) 38vw, 100vw" strength={14} className="aspect-[4/5] rounded-sm" />
+          <ParallaxImage image={images.exceptionalCare} sizes="(min-width:1024px) 38vw, 100vw" strength={14} className="aspect-[4/5] rounded-sm" />
         </Reveal>
       </Container>
     </section>

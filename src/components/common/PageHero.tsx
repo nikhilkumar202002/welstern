@@ -38,7 +38,7 @@ export default function PageHero({ title, intro, crumbs = [], aside, image = ima
             </ol>
           </nav>
           <Reveal>
-            <h1 className="text-[clamp(2.6rem,1.4rem+4vw,5.25rem)] leading-[1.02] text-ivory [&_em]:!text-gold-light">{title}</h1>
+            <h1 className="text-[45px] leading-[1.1] text-ivory [&_em]:!text-gold-light">{title}</h1>
             {intro && <p className="mt-8 max-w-2xl text-lg leading-relaxed text-ivory/80">{intro}</p>}
           </Reveal>
         </div>

@@ -13,11 +13,11 @@ import ArtFrame from '../common/ArtFrame'
 type Option = { id: string; icon: LucideIcon; label: string; note: string; slugs: string[] }
 
 const options: Option[] = [
-  { id: 'smile', icon: Smile, label: 'I want to improve my smile', note: 'Cosmetic options are always discussed in the context of your oral health and personal goals.', slugs: ['digital-smile-design', 'veneers-and-crowns', 'teeth-whitening'] },
-  { id: 'missing', icon: Puzzle, label: 'I have missing teeth', note: 'There are several ways to replace missing teeth. Your dentist will explain which may be suitable.', slugs: ['dental-implants', 'veneers-and-crowns'] },
-  { id: 'straight', icon: AlignHorizontalSpaceAround, label: 'I want straighter teeth', note: 'Alignment options depend on your bite and lifestyle, and are explained side by side.', slugs: ['orthodontics-and-aligners', 'digital-smile-design'] },
-  { id: 'discomfort', icon: Zap, label: 'I have tooth discomfort', note: 'Discomfort can have many causes. An examination is the right first step to understand yours.', slugs: ['emergency-dental-care', 'root-canal-treatment', 'preventive-check-ups'] },
-  { id: 'checkup', icon: CalendarCheck, label: 'I need a routine check-up', note: 'Regular check-ups help keep your teeth and gums healthy and concerns small.', slugs: ['preventive-check-ups', 'teeth-whitening'] },
+  { id: 'smile', icon: Smile, label: 'I want to improve my smile', note: 'Cosmetic options are always discussed in the context of your oral health and personal goals.', slugs: ['cosmetic-dentistry', 'orthodontics'] },
+  { id: 'missing', icon: Puzzle, label: 'I have missing teeth', note: 'There are several ways to replace missing teeth. Your dentist will explain which may be suitable.', slugs: ['restorative-dentistry', 'cosmetic-dentistry'] },
+  { id: 'straight', icon: AlignHorizontalSpaceAround, label: 'I want straighter teeth', note: 'Alignment options depend on your bite and lifestyle, and are explained side by side.', slugs: ['orthodontics', 'cosmetic-dentistry'] },
+  { id: 'discomfort', icon: Zap, label: 'I have tooth discomfort', note: 'Discomfort can have many causes. An examination is the right first step to understand yours.', slugs: ['emergency-dental-care', 'restorative-dentistry', 'general-dentistry'] },
+  { id: 'checkup', icon: CalendarCheck, label: 'I need a routine check-up', note: 'Regular check-ups help keep your teeth and gums healthy and concerns small.', slugs: ['general-dentistry', 'pediatric-dentistry'] },
 ]
 
 const tones = ['beige', 'sage', 'ivory'] as const
@@ -111,8 +111,7 @@ export default function TreatmentFinder() {
                           <ArrowUpRight className="h-4 w-4 transition-transform duration-300 ease-lux group-hover:rotate-45" strokeWidth={1.5} />
                         </span>
                       </div>
-                      <p className="mt-4 text-[0.68rem] font-medium uppercase tracking-[0.2em] text-muted">{t.category}</p>
-                      <h4 className="mt-1.5 font-serif text-[1.125rem] leading-snug text-forest transition-colors group-hover:text-gold-deep">{t.name}</h4>
+                      <h4 className="mt-4 font-serif text-[1.125rem] leading-snug text-forest transition-colors group-hover:text-gold-deep">{t.name}</h4>
                       <p className="mt-1.5 text-[0.875rem] leading-relaxed text-muted">{t.short}</p>
                     </Link>
                   </li>

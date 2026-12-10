@@ -30,6 +30,17 @@ import expCare from '../assets/images/exp-care-440.webp'
 import intlPortrait from '../assets/images/intl-portrait-800.webp'
 import bannerQuote960 from '../assets/images/banner-quote-960.webp'
 import bannerQuote1500 from '../assets/images/banner-quote-1500.webp'
+import heroSlide1 from '../assets/home/hero-banner.webp'
+import heroSlide2 from '../assets/home/hero-banner-2.webp'
+import aboutHome from '../assets/home/about-home-section.webp'
+import ourAttention from '../assets/home/our-attention.webp'
+import exceptionalCare from '../assets/home/Exceptional-Care.webp'
+import sGeneral from '../assets/services/general-denstry.webp'
+import sCosmetic from '../assets/services/cosmetic-denstry.webp'
+import sRestorative from '../assets/services/Restorative-Dentistry.webp'
+import sOrtho from '../assets/services/Orthodontics.webp'
+import sPediatric from '../assets/services/Pediatric-Dentistry.webp'
+import sEmergency from '../assets/services/Emergency-Dental-Care.webp'
 
 
 export type SiteImage = {
@@ -106,4 +117,15 @@ export const images = {
   tWhitening: { src: tWhitening, width: 800, height: 600, alt: 'A relaxed patient during a cosmetic dental appointment', source: 'client' },
   tRootCanal: { src: tRootCanal, width: 800, height: 600, alt: 'A clinician using a precision instrument', source: 'client' },
   tPreventive: { src: tPreventive, width: 800, height: 600, alt: 'A routine dental appointment in a modern clinic', source: 'client' },
+  heroSlide1: { src: heroSlide1, width: 2000, height: 1334, alt: 'A dentist gently examining a young boy in a calm treatment room', source: 'client' },
+  heroSlide2: { src: heroSlide2, width: 1920, height: 1280, alt: 'A smiling dentist examining a relaxed patient during a check-up', source: 'client' },
+  aboutHome: { src: aboutHome, width: 2000, height: 1333, alt: 'A dentist treating a smiling patient in a bright, modern clinic', source: 'client' },
+  ourAttention: { src: ourAttention, width: 2000, height: 1333, alt: 'A smiling patient in protective glasses during careful treatment by two clinicians', source: 'client' },
+  exceptionalCare: { src: exceptionalCare, width: 1333, height: 2000, alt: 'A dentist using a dental microscope while treating a reclining patient', source: 'client' },
+  sGeneral: { src: sGeneral, width: 2000, height: 1333, alt: 'A dentist examining a patient’s teeth during a routine check-up', source: 'client' },
+  sCosmetic: { src: sCosmetic, width: 2000, height: 1333, alt: 'A patient admiring her smile in a hand mirror after cosmetic treatment', source: 'client' },
+  sRestorative: { src: sRestorative, width: 2000, height: 1333, alt: 'A clinician carrying out restorative treatment on a patient’s tooth', source: 'client' },
+  sOrtho: { src: sOrtho, width: 2000, height: 1333, alt: 'Close view of a patient’s braces being adjusted', source: 'client' },
+  sPediatric: { src: sPediatric, width: 2000, height: 1333, alt: 'A dentist gently examining a young girl while her mother looks on', source: 'client' },
+  sEmergency: { src: sEmergency, width: 2000, height: 1333, alt: 'A patient with toothache speaking with a dental nurse', source: 'client' },
 } satisfies Record<string, SiteImage>

@@ -5,30 +5,20 @@ import Reveal from '../components/common/Reveal'
 import TreatmentCard from '../components/common/TreatmentCard'
 import TreatmentFinder from '../components/home/TreatmentFinder'
 import AppointmentSection from '../components/home/AppointmentSection'
-import { treatmentCategories, treatments } from '../data/treatments'
+import { treatments } from '../data/treatments'
 
 export default function Treatments() {
-  usePageMeta('Treatments', 'Explore personalised dental treatments at Weltstern Dental, from smile design to restorative and preventive care.')
-  let idx = 0
+  usePageMeta('Treatments', 'Explore personalised dental treatments at Weltstern Dental, from general and cosmetic dentistry to orthodontics, pediatric and emergency care.')
   return (
     <>
       <PageHero crumbs={[{ label: 'Treatments' }]} title={<>Expert care for <em className="text-gold-deep">every kind of smile.</em></>} intro="Explore personalised dental treatments designed around your oral health, comfort, and individual goals." />
-      {treatmentCategories.map((cat) => {
-        const list = treatments.filter((t) => t.category === cat.name)
-        return (
-          <section key={cat.name} aria-labelledby={`cat-${cat.name}`} className="border-b border-line bg-white py-16 md:py-24">
-            <Container className="grid gap-10 lg:grid-cols-12">
-              <Reveal className="lg:col-span-3">
-                <h2 id={`cat-${cat.name}`} className="text-display text-forest">{cat.name}</h2>
-                <p className="mt-3 text-muted">{cat.description}</p>
-              </Reveal>
-              <ul className="grid gap-12 md:grid-cols-2 lg:col-span-9 lg:grid-cols-3">
-                {list.map((t) => <Reveal as="li" key={t.slug}><TreatmentCard treatment={t} index={idx++} /></Reveal>)}
-              </ul>
-            </Container>
-          </section>
-        )
-      })}
+      <section aria-label="Our services" className="border-b border-line bg-white py-16 md:py-24">
+        <Container>
+          <ul className="grid gap-x-8 gap-y-14 md:grid-cols-2 lg:grid-cols-3 lg:gap-x-10">
+            {treatments.map((t, i) => <Reveal as="li" key={t.slug} delay={(i % 3) * 0.08}><TreatmentCard treatment={t} index={i} /></Reveal>)}
+          </ul>
+        </Container>
+      </section>
       <TreatmentFinder />
       <AppointmentSection />
     </>

@@ -37,7 +37,7 @@ export default function AboutSection() {
         {/* Row 2: image and points, equal height */}
         <div className="mt-12 grid gap-6 lg:mt-16 lg:grid-cols-12 lg:gap-8">
           <Reveal className="relative min-h-[360px] overflow-hidden rounded-md md:min-h-[460px] lg:col-span-6">
-            <ParallaxImage image={images.aboutConsultation} sizes="(min-width:1024px) 46vw, 100vw" strength={14} className="absolute inset-0 h-full w-full" />
+            <ParallaxImage image={images.aboutHome} sizes="(min-width:1024px) 46vw, 100vw" strength={14} className="absolute inset-0 h-full w-full" />
           </Reveal>
 
           <div className="flex flex-col gap-4 lg:col-span-6">
@@ -47,7 +47,7 @@ export default function AboutSection() {
                   as="li"
                   key={title}
                   delay={i * 0.08}
-                  className="flex flex-1 items-start gap-5 rounded-md border border-line bg-ivory p-6 md:p-7"
+                  className="flex flex-1 items-start gap-5 rounded-md border border-forest/25 bg-ivory p-6 md:p-7"
                 >
                   <span aria-hidden className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white text-gold-deep">
                     <Icon className="h-5 w-5" strokeWidth={1.4} />

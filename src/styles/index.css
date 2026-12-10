@@ -15,7 +15,7 @@
     line-height: 1.7;
     overflow-x: hidden;
   }
-  h1, h2, h3, h4 { @apply font-serif font-normal text-forest; }
+  h1, h2, h3, h4, h5, h6 { @apply font-serif font-normal capitalize text-forest; }
   /* No italic styling anywhere: <em> keeps its colour accent only */
   em, i, cite { font-style: normal; }
   ::selection { background: #D8C49B; color: #092C25; }

@@ -17,7 +17,7 @@ export default function SmileDesignSection() {
       <Container className="section-y relative grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
         <div className="relative order-2 lg:order-1 lg:col-span-5">
           <div aria-hidden className="absolute -left-4 -top-4 h-full w-full border border-gold-light/40 md:-left-6 md:-top-6" />
-          <ParallaxImage image={images.smileDetail} sizes="(min-width:1024px) 38vw, 100vw" strength={14} className="relative aspect-square rounded-sm" />
+          <ParallaxImage image={images.ourAttention} sizes="(min-width:1024px) 38vw, 100vw" strength={14} className="relative aspect-square rounded-sm" />
         </div>
 
         <div className="order-1 lg:order-2 lg:col-span-6 lg:col-start-7">
@@ -39,7 +39,7 @@ export default function SmileDesignSection() {
               </Reveal>
             ))}
           </ol>
-          <Reveal className="mt-12"><Button variant="light" to="/treatments/digital-smile-design" arrow>Discover Smile Design</Button></Reveal>
+          <Reveal className="mt-12"><Button variant="light" to="/treatments/cosmetic-dentistry" arrow>Discover Cosmetic Dentistry</Button></Reveal>
         </div>
       </Container>
     </section>

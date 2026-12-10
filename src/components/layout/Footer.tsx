@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { siteConfig } from '../../data/siteConfig'
-import { treatmentCategories, treatments } from '../../data/treatments'
+import { treatments } from '../../data/treatments'
 import Logo from '../common/Logo'
 
 
@@ -31,9 +31,8 @@ export default function Footer() {
           <nav aria-label="Our treatments" className="lg:col-span-2">
             <p className={colTitle}>Our Treatments</p>
             <ul className="mt-6 space-y-3">
-              {treatmentCategories.map((c) => {
-                const first = treatments.find((t) => t.category === c.name)
-                return <li key={c.name}><Link to={first ? `/treatments/${first.slug}` : '/treatments'} className={linkCls}>{c.name}</Link></li>
+              {treatments.map((t) => {
+                return <li key={t.slug}><Link to={`/treatments/${t.slug}`} className={linkCls}>{t.name}</Link></li>
               })}
             </ul>
           </nav>
