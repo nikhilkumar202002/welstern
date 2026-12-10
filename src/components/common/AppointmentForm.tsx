@@ -14,7 +14,7 @@ type FormValues = {
   consent: boolean
 }
 
-type Props = { defaultTreatment?: string; dark?: boolean; onDone?: () => void }
+type Props = { defaultTreatment?: string; dark?: boolean; compact?: boolean; onDone?: () => void }
 
 const today = () => new Date().toISOString().split('T')[0]
 
@@ -23,7 +23,7 @@ const today = () => new Date().toISOString().split('T')[0]
  * Submitting only validates locally and shows a clearly labelled demo state.
  * Connect to a secure, compliant endpoint before launch.
  */
-export default function AppointmentForm({ defaultTreatment = '', dark, onDone }: Props) {
+export default function AppointmentForm({ defaultTreatment = '', dark, compact, onDone }: Props) {
   const uid = useId()
   const [submitted, setSubmitted] = useState(false)
   const {
@@ -39,7 +39,8 @@ export default function AppointmentForm({ defaultTreatment = '', dark, onDone }:
     setSubmitted(true)
   }
 
-  const labelCls = `label ${dark ? '!text-gold-light' : ''}`
+  const labelCls = `label ${dark ? '!text-gold-light' : ''} ${compact ? '!mb-1.5 !text-[0.72rem]' : ''}`
+  const fieldCls = `field ${compact ? '!py-2.5 !text-[0.9rem]' : ''}`
   const errCls = `mt-2 text-[0.82rem] ${dark ? 'text-[#F3C7B8]' : 'text-red-800'}`
   const id = (n: string) => `${uid}-${n}`
 
@@ -63,25 +64,25 @@ export default function AppointmentForm({ defaultTreatment = '', dark, onDone }:
   const err = (k: keyof FormValues) => (errors[k] ? { 'aria-invalid': true as const, 'aria-describedby': id(`${k}-err`) } : {})
 
   return (
-    <form noValidate onSubmit={handleSubmit(onSubmit)} className="grid gap-6 md:grid-cols-2" aria-describedby={id('note')}>
+    <form noValidate onSubmit={handleSubmit(onSubmit)} className={`grid md:grid-cols-2 ${compact ? 'gap-4' : 'gap-6'}`} aria-describedby={id('note')}>
       <div className="md:col-span-2">
         <label htmlFor={id('fullName')} className={labelCls}>Full name</label>
-        <input id={id('fullName')} className="field" autoComplete="name" {...err('fullName')} {...register('fullName', { required: 'Please enter your full name.', minLength: { value: 2, message: 'Please enter your full name.' } })} />
+        <input id={id('fullName')} className={fieldCls} autoComplete="name" {...err('fullName')} {...register('fullName', { required: 'Please enter your full name.', minLength: { value: 2, message: 'Please enter your full name.' } })} />
         {errors.fullName && <p id={id('fullName-err')} className={errCls}>{errors.fullName.message}</p>}
       </div>
       <div>
         <label htmlFor={id('phone')} className={labelCls}>Phone number</label>
-        <input id={id('phone')} type="tel" inputMode="tel" className="field" autoComplete="tel" {...err('phone')} {...register('phone', { required: 'Please enter a phone number.', pattern: { value: /^\+?[0-9 ()-]{7,18}$/, message: 'Please enter a valid phone number.' } })} />
+        <input id={id('phone')} type="tel" inputMode="tel" className={fieldCls} autoComplete="tel" {...err('phone')} {...register('phone', { required: 'Please enter a phone number.', pattern: { value: /^\+?[0-9 ()-]{7,18}$/, message: 'Please enter a valid phone number.' } })} />
         {errors.phone && <p id={id('phone-err')} className={errCls}>{errors.phone.message}</p>}
       </div>
       <div>
         <label htmlFor={id('email')} className={labelCls}>Email address</label>
-        <input id={id('email')} type="email" className="field" autoComplete="email" {...err('email')} {...register('email', { required: 'Please enter your email address.', pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, message: 'Please enter a valid email address.' } })} />
+        <input id={id('email')} type="email" className={fieldCls} autoComplete="email" {...err('email')} {...register('email', { required: 'Please enter your email address.', pattern: { value: /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/, message: 'Please enter a valid email address.' } })} />
         {errors.email && <p id={id('email-err')} className={errCls}>{errors.email.message}</p>}
       </div>
       <div>
         <label htmlFor={id('treatment')} className={labelCls}>Preferred treatment</label>
-        <select id={id('treatment')} className="field appearance-none bg-[url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%228%22 fill=%22none%22 stroke=%22%23123D34%22 stroke-width=%221.3%22%3E%3Cpath d=%22M1 1l5 5 5-5%22/%3E%3C/svg%3E')] bg-[length:12px] bg-[right_1rem_center] bg-no-repeat pr-10" {...err('treatment')} {...register('treatment', { required: 'Please choose an option.' })}>
+        <select id={id('treatment')} className={`${fieldCls} appearance-none bg-[url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2212%22 height=%228%22 fill=%22none%22 stroke=%22%23123D34%22 stroke-width=%221.3%22%3E%3Cpath d=%22M1 1l5 5 5-5%22/%3E%3C/svg%3E')] bg-[length:12px] bg-[right_1rem_center] bg-no-repeat pr-10`} {...err('treatment')} {...register('treatment', { required: 'Please choose an option.' })}>
           <option value="">Select an option</option>
           <option value="consultation">General consultation · not sure yet</option>
           {treatments.map((t) => <option key={t.slug} value={t.slug}>{t.name}</option>)}
@@ -90,16 +91,16 @@ export default function AppointmentForm({ defaultTreatment = '', dark, onDone }:
       </div>
       <div>
         <label htmlFor={id('date')} className={labelCls}>Preferred date</label>
-        <input id={id('date')} type="date" min={today()} className="field" {...err('date')} {...register('date', { required: 'Please choose a preferred date.', validate: (v) => v >= today() || 'Please choose a date from today onwards.' })} />
+        <input id={id('date')} type="date" min={today()} className={fieldCls} {...err('date')} {...register('date', { required: 'Please choose a preferred date.', validate: (v) => v >= today() || 'Please choose a date from today onwards.' })} />
         {errors.date && <p id={id('date-err')} className={errCls}>{errors.date.message}</p>}
       </div>
       <div className="md:col-span-2">
         <label htmlFor={id('message')} className={labelCls}>Message <span className="normal-case tracking-normal opacity-70">(optional)</span></label>
-        <textarea id={id('message')} rows={3} className="field resize-y" placeholder="Anything you would like us to know. Please avoid sharing detailed medical information here." {...register('message', { maxLength: { value: 600, message: 'Please keep your message under 600 characters.' } })} {...err('message')} />
+        <textarea id={id('message')} rows={compact ? 2 : 3} className={`${fieldCls} resize-y`} placeholder="Anything you would like us to know. Please avoid sharing detailed medical information here." {...register('message', { maxLength: { value: 600, message: 'Please keep your message under 600 characters.' } })} {...err('message')} />
         {errors.message && <p id={id('message-err')} className={errCls}>{errors.message.message}</p>}
       </div>
       <div className="md:col-span-2">
-        <label className={`flex cursor-pointer items-start gap-3 text-[0.9rem] leading-relaxed ${dark ? 'text-ivory/85' : 'text-muted'}`}>
+        <label className={`flex cursor-pointer items-start gap-3 ${compact ? 'text-[0.82rem]' : 'text-[0.9rem]'} leading-relaxed ${dark ? 'text-ivory/85' : 'text-muted'}`}>
           <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-forest" {...err('consent')} {...register('consent', { required: 'Please confirm you agree to be contacted.' })} />
           <span>I agree to be contacted by Weltstern Dental about my enquiry and have read the <a href="#/privacy" className="underline decoration-gold underline-offset-4">Privacy Policy</a>.</span>
         </label>

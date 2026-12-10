@@ -38,13 +38,6 @@ export default function HeroSection() {
           </motion.div>
         </Container>
       </motion.div>
-
-      <div aria-hidden className="absolute bottom-8 right-8 hidden flex-col items-center gap-3 text-[0.62rem] uppercase tracking-[0.3em] text-ivory/60 md:flex lg:bottom-12 lg:right-14">
-        <span className="[writing-mode:vertical-rl]">Scroll</span>
-        <span className="relative h-14 w-px overflow-hidden bg-ivory/20">
-          <span className="absolute inset-x-0 top-0 h-1/2 bg-gold-light" />
-        </span>
-      </div>
     </section>
   )
 }

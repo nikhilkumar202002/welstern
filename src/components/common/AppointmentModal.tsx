@@ -46,7 +46,7 @@ export default function AppointmentModal({ open, onClose, treatment }: Props) {
             data-lenis-prevent
             aria-modal="true"
             aria-labelledby="booking-title"
-            className="relative max-h-[92vh] w-full max-w-3xl overflow-y-auto rounded-t-lg bg-ivory p-6 sm:p-10 md:rounded-md md:p-12"
+            className="relative max-h-[92vh] w-full max-w-2xl overflow-y-auto rounded-t-lg bg-ivory p-6 sm:p-8 md:rounded-md md:p-9"
             initial={{ y: 40, opacity: 0 }}
             animate={{ y: 0, opacity: 1 }}
             exit={{ y: 30, opacity: 0 }}
@@ -55,9 +55,9 @@ export default function AppointmentModal({ open, onClose, treatment }: Props) {
             <button type="button" onClick={onClose} aria-label="Close consultation form" className="absolute right-4 top-4 flex h-11 w-11 items-center justify-center rounded-full text-forest hover:bg-beige md:right-6 md:top-6">
               <X className="h-5 w-5" strokeWidth={1.4} />
             </button>
-            <h2 id="booking-title" className="pr-10 text-display text-forest">Request a consultation</h2>
-            <p className="mb-8 mt-3 max-w-lg text-muted">Share a few details and our team will be in touch to find a time that suits you.</p>
-            <AppointmentForm defaultTreatment={treatment} onDone={onClose} />
+            <h2 id="booking-title" className="pr-10 font-serif text-[1.75rem] leading-tight text-forest md:text-[2rem]">Request a consultation</h2>
+            <p className="mb-6 mt-2 max-w-lg text-[0.95rem] leading-relaxed text-muted">Share a few details and our team will be in touch to find a time that suits you.</p>
+            <AppointmentForm compact defaultTreatment={treatment} onDone={onClose} />
           </motion.div>
         </motion.div>
       )}

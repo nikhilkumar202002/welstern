@@ -11,7 +11,7 @@ import Container from '../common/Container'
 import MegaMenu from './MegaMenu'
 import MobileMenu from './MobileMenu'
 
-const navLink = 'relative whitespace-nowrap py-2 text-[0.88rem] xl:text-[0.9rem] tracking-[0.02em] transition-colors duration-300'
+const navLink = 'relative whitespace-nowrap py-2 text-[0.88rem] xl:text-[0.9rem] transition-colors duration-300'
 
 export default function Header() {
   const scrolled = useScrolled(40)
@@ -38,9 +38,9 @@ export default function Header() {
 
       {/* Slim top bar: scrolls away naturally */}
       <div className="hidden border-b border-gold/20 bg-forest-deep text-ivory/80 lg:block">
-        <Container className="flex h-10 items-center justify-between text-[0.72rem] tracking-[0.14em]">
+        <Container className="flex h-10 items-center justify-between text-[0.72rem]">
           <p className="flex items-center gap-4 uppercase">
-            <span className="text-gold-light">Part of Weltstern</span>
+            <span className="text-gold-light">Weltstern</span>
             <span aria-hidden className="h-3 w-px bg-ivory/25" />
             <span className="flex gap-3">
               {siteConfig.divisions.map((d) => (
