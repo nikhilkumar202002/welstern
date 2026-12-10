@@ -11,7 +11,7 @@ export default function Footer() {
   const { contact, social, brand, divisions, legal } = siteConfig
   return (
     <footer className="bg-forest-deep text-ivory">
-      <div className="w-full px-5 pb-10 pt-20 sm:px-8 md:pt-28 lg:px-[60px]">
+      <div className="container-site pb-10 pt-20 md:pt-28">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-3">
             <Logo dark />
