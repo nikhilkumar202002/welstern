@@ -11,6 +11,8 @@ import SpecialistsSection from '../components/home/SpecialistsSection'
 import PatientExperience from '../components/home/PatientExperience'
 import PatientJourney from '../components/home/PatientJourney'
 import SmileGallery from '../components/home/SmileGallery'
+import TestimonialsSection from '../components/home/TestimonialsSection'
+import GallerySection from '../components/home/GallerySection'
 import InternationalPatients from '../components/home/InternationalPatients'
 import FAQSection from '../components/home/FAQSection'
 import AppointmentSection from '../components/home/AppointmentSection'
@@ -31,6 +33,8 @@ export default function Home() {
       <PatientExperience />
       <PatientJourney />
       <SmileGallery />
+      <TestimonialsSection />
+      <GallerySection />
       <InternationalPatients />
       <FAQSection />
       <AppointmentSection />
