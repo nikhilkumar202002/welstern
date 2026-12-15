@@ -7,10 +7,10 @@ import { images } from '../../data/images'
 import Reveal from '../common/Reveal'
 
 const values: { icon: LucideIcon; t: string; d: string }[] = [
-  { icon: UserRound, t: 'Personal attention', d: 'You are seen as a person first, never simply an appointment.' },
-  { icon: Armchair, t: 'Comfortable consultations', d: 'An unhurried pace and a calm, welcoming setting.' },
-  { icon: MessagesSquare, t: 'Clear communication', d: 'Options, steps and costs explained in plain language.' },
-  { icon: HeartHandshake, t: 'Thoughtful follow-up', d: 'We stay in touch after treatment to see how you are.' },
+  { icon: UserRound, t: 'Personal attention', d: 'We listen to your concerns first and tailor every visit around you, never rushing you through.' },
+  { icon: Armchair, t: 'Comfortable consultations', d: 'Relax in a calm, welcoming space with plenty of time to ask questions at your own pace.' },
+  { icon: MessagesSquare, t: 'Clear communication', d: 'Every treatment option, step, and cost is explained upfront in simple, everyday language.' },
+  { icon: HeartHandshake, t: 'Thoughtful follow-up', d: 'Our care continues after your visit—we check in to make sure you are healing comfortably.' },
 ]
 
 export default function PatientExperience() {
@@ -56,7 +56,7 @@ export default function PatientExperience() {
         </dl>
 
         <Reveal className="mt-12 flex justify-center">
-          <Button variant="outline" to="/patient-experience" arrow>The Patient Experience</Button>
+          <Button variant="primary" to="/patient-experience" arrow>The Patient Experience</Button>
         </Reveal>
       </Container>
     </section>

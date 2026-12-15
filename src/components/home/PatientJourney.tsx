@@ -30,7 +30,7 @@ export default function PatientJourney() {
             <p className="text-[1.0625rem] leading-normal text-muted">
               Four clear steps, each explained before it begins, so you always know where you are and what comes next.
             </p>
-            <Button className="mt-6" variant="outline" arrow onClick={() => openBooking()}>Start With a Consultation</Button>
+            <Button className="mt-6" variant="primary" arrow onClick={() => openBooking()}>Start With a Consultation</Button>
           </Reveal>
         </div>
 
@@ -39,31 +39,28 @@ export default function PatientJourney() {
           {/* connector line through the step markers (desktop) */}
           <span aria-hidden className="absolute left-[12.5%] right-[12.5%] top-[50px] hidden h-px bg-gold/40 lg:block" />
 
-          {steps.map(({ icon: Icon, t, d }, i) => {
-            const last = i === steps.length - 1
-            return (
-              <Reveal
-                as="li"
-                key={t}
-                delay={i * 0.08}
-                className={`relative flex flex-col rounded-lg border p-6 md:p-7 ${last ? 'border-forest bg-forest text-ivory' : 'border-line bg-ivory text-forest'}`}
-              >
-                <div className="flex items-center justify-between">
-                  <span
-                    aria-hidden
-                    className={`relative z-10 flex h-11 w-11 items-center justify-center rounded-full ring-8 ${last ? 'bg-gold text-forest-deep ring-forest' : 'bg-white text-gold-deep ring-ivory'}`}
-                  >
-                    <Icon className="h-5 w-5" strokeWidth={1.4} />
-                  </span>
-                  <span aria-hidden className={`text-[0.75rem] font-medium tracking-[0.18em] ${last ? 'text-gold-light' : 'text-muted'}`}>
-                    Step {String(i + 1).padStart(2, '0')}
-                  </span>
-                </div>
-                <h3 className={`mt-8 font-serif text-[1.125rem] leading-tight ${last ? 'text-ivory' : 'text-forest'}`}>{t}</h3>
-                <p className={`mt-2 text-[0.875rem] leading-normal ${last ? 'text-ivory/70' : 'text-muted'}`}>{d}</p>
-              </Reveal>
-            )
-          })}
+          {steps.map(({ icon: Icon, t, d }, i) => (
+            <Reveal
+              as="li"
+              key={t}
+              delay={i * 0.08}
+              className="group relative flex flex-col rounded-lg border border-line bg-ivory p-6 text-forest transition-colors duration-300 ease-lux hover:border-forest hover:bg-forest md:p-7"
+            >
+              <div className="flex items-center justify-between">
+                <span
+                  aria-hidden
+                  className="relative z-10 flex h-11 w-11 items-center justify-center rounded-full bg-white text-gold-deep ring-8 ring-ivory transition-colors duration-300 ease-lux group-hover:bg-gold group-hover:text-forest-deep group-hover:ring-forest"
+                >
+                  <Icon className="h-5 w-5" strokeWidth={1.4} />
+                </span>
+                <span aria-hidden className="text-[0.75rem] font-medium tracking-[0.18em] text-muted transition-colors duration-300 group-hover:text-gold-light">
+                  Step {String(i + 1).padStart(2, '0')}
+                </span>
+              </div>
+              <h3 className="mt-8 font-serif text-[1.125rem] leading-tight text-forest transition-colors duration-300 group-hover:text-ivory">{t}</h3>
+              <p className="mt-2 text-[0.875rem] leading-normal text-muted transition-colors duration-300 group-hover:text-ivory/70">{d}</p>
+            </Reveal>
+          ))}
         </ol>
       </Container>
     </section>

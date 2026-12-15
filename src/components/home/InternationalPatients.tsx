@@ -29,7 +29,7 @@ export default function InternationalPatients() {
             ))}
           </ul>
           <div className="mt-10 flex flex-wrap items-center gap-6">
-            <Button variant="outline" to="/international-patients" arrow>Plan Your Visit</Button>
+            <Button variant="primary" to="/international-patients" arrow>Plan Your Visit</Button>
           </div>
         </Reveal>
         <Reveal className="lg:order-1 lg:col-span-5">

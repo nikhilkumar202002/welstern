@@ -18,7 +18,7 @@ export default function SpecialistsSection() {
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-5 lg:col-start-8">
             <p className="text-[1.0625rem] leading-normal text-muted">Our specialists will be introduced here with their portraits, qualifications and areas of focus once profiles have been confirmed.</p>
-            <Button variant="text" to="/specialists" arrow className="mt-3 !min-h-0">Meet the Team</Button>
+            <Button variant="primary" to="/specialists" arrow className="mt-6">Meet the Team</Button>
           </Reveal>
         </div>
         <ul className="mt-16 grid gap-12 sm:grid-cols-2 lg:grid-cols-3 lg:gap-10">
