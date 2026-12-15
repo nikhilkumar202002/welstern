@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { AnimatePresence, motion } from 'framer-motion'
 import { AlignHorizontalSpaceAround, ArrowUpRight, CalendarCheck, Puzzle, Smile, Zap, type LucideIcon } from 'lucide-react'
 import { getTreatment } from '../../data/treatments'
+import { images, type SiteImage } from '../../data/images'
 import { useBooking } from '../../hooks/useBooking'
 import Button from '../common/Button'
 import Container from '../common/Container'
@@ -10,12 +11,13 @@ import Reveal from '../common/Reveal'
 import ImageReveal from '../common/ImageReveal'
 import ArtFrame from '../common/ArtFrame'
 
-type Option = { id: string; icon: LucideIcon; label: string; note: string; slugs: string[] }
+// `images` swaps in a different photo for a suggested treatment on this tab only
+type Option = { id: string; icon: LucideIcon; label: string; note: string; slugs: string[]; images?: Record<string, SiteImage> }
 
 const options: Option[] = [
-  { id: 'smile', icon: Smile, label: 'I want to improve my smile', note: 'Cosmetic options are always discussed in the context of your oral health and personal goals.', slugs: ['cosmetic-dentistry', 'orthodontics'] },
-  { id: 'missing', icon: Puzzle, label: 'I have missing teeth', note: 'There are several ways to replace missing teeth. Your dentist will explain which may be suitable.', slugs: ['restorative-dentistry', 'cosmetic-dentistry'] },
-  { id: 'straight', icon: AlignHorizontalSpaceAround, label: 'I want straighter teeth', note: 'Alignment options depend on your bite and lifestyle, and are explained side by side.', slugs: ['orthodontics', 'cosmetic-dentistry'] },
+  { id: 'smile', icon: Smile, label: 'I want to improve my smile', note: 'Cosmetic options are always discussed in the context of your oral health and personal goals.', slugs: ['cosmetic-dentistry', 'orthodontics'], images: { 'cosmetic-dentistry': images.sCosmetic2, orthodontics: images.sOrtho2 } },
+  { id: 'missing', icon: Puzzle, label: 'I have missing teeth', note: 'There are several ways to replace missing teeth. Your dentist will explain which may be suitable.', slugs: ['restorative-dentistry', 'cosmetic-dentistry'], images: { 'restorative-dentistry': images.sRestorative2, 'cosmetic-dentistry': images.sCosmetic3 } },
+  { id: 'straight', icon: AlignHorizontalSpaceAround, label: 'I want straighter teeth', note: 'Alignment options depend on your bite and lifestyle, and are explained side by side.', slugs: ['orthodontics', 'cosmetic-dentistry'], images: { 'cosmetic-dentistry': images.sCosmetic4 } },
   { id: 'discomfort', icon: Zap, label: 'I have tooth discomfort', note: 'Discomfort can have many causes. An examination is the right first step to understand yours.', slugs: ['emergency-dental-care', 'restorative-dentistry', 'general-dentistry'] },
   { id: 'checkup', icon: CalendarCheck, label: 'I need a routine check-up', note: 'Regular check-ups help keep your teeth and gums healthy and concerns small.', slugs: ['general-dentistry', 'pediatric-dentistry'] },
 ]
@@ -95,12 +97,14 @@ export default function TreatmentFinder() {
               </div>
 
               <ul className={`grid gap-6 sm:grid-cols-2 lg:col-span-8 ${suggestions.length > 2 ? 'xl:grid-cols-3' : ''}`}>
-                {suggestions.map((t, i) => (
+                {suggestions.map((t, i) => {
+                  const image = current.images?.[t.slug] ?? t.image
+                  return (
                   <li key={t.slug}>
                     <Link to={`/treatments/${t.slug}`} className="group block h-full focus-visible:outline-offset-4">
                       <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-beige">
-                        {t.image ? (
-                          <ImageReveal image={t.image} className="h-full" sizes="(min-width:1280px) 20vw, (min-width:640px) 40vw, 100vw" zoomOnHover />
+                        {image ? (
+                          <ImageReveal image={image} className="h-full" sizes="(min-width:1280px) 20vw, (min-width:640px) 40vw, 100vw" zoomOnHover />
                         ) : (
                           <ArtFrame label={t.imageNote} tone={tones[i % 3]} className="h-full transition-transform duration-700 ease-lux group-hover:scale-[1.03]" />
                         )}
@@ -112,7 +116,8 @@ export default function TreatmentFinder() {
                       <p className="mt-1.5 text-[0.875rem] leading-relaxed text-muted">{t.short}</p>
                     </Link>
                   </li>
-                ))}
+                  )
+                })}
               </ul>
             </motion.div>
           </AnimatePresence>

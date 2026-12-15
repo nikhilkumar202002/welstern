@@ -41,6 +41,11 @@ import sRestorative from '../assets/services/Restorative-Dentistry.webp'
 import sOrtho from '../assets/services/Orthodontics.webp'
 import sPediatric from '../assets/services/Pediatric-Dentistry.webp'
 import sEmergency from '../assets/services/Emergency-Dental-Care.webp'
+import sCosmetic2 from '../assets/services/cosmetic-dentistry-2-compressed.webp'
+import sOrtho2 from '../assets/services/orthodontics-2-compressed.webp'
+import sRestorative2 from '../assets/services/restorative-dentistry-2-compressed.webp'
+import sCosmetic3 from '../assets/services/cosmetic-denstry-3-compressed.webp'
+import sCosmetic4 from '../assets/services/cosmetic-denstry-4-compressed.webp'
 
 
 export type SiteImage = {
@@ -128,4 +133,10 @@ export const images = {
   sOrtho: { src: sOrtho, width: 2000, height: 1333, alt: 'Close view of a patient’s braces being adjusted', source: 'client' },
   sPediatric: { src: sPediatric, width: 2000, height: 1333, alt: 'A dentist gently examining a young girl while her mother looks on', source: 'client' },
   sEmergency: { src: sEmergency, width: 2000, height: 1333, alt: 'A patient with toothache speaking with a dental nurse', source: 'client' },
+  // Secondary photos, used in the treatment finder's first three tabs
+  sCosmetic2: { src: sCosmetic2, width: 1500, height: 1000, alt: 'A clinician using a curing light on a patient’s teeth while she wears protective glasses', source: 'client' },
+  sOrtho2: { src: sOrtho2, width: 1500, height: 1000, alt: 'Close view of a clinician checking a patient’s braces', source: 'client' },
+  sRestorative2: { src: sRestorative2, width: 1500, height: 1000, alt: 'A dentist treating a relaxed patient in the dental chair', source: 'client' },
+  sCosmetic3: { src: sCosmetic3, width: 1500, height: 1000, alt: 'A dentist matching tooth shades with a shade guide beside a smiling patient', source: 'client' },
+  sCosmetic4: { src: sCosmetic4, width: 1500, height: 1000, alt: 'A smiling patient in the dental chair with her dentist and dental nurse beside her', source: 'client' },
 } satisfies Record<string, SiteImage>
