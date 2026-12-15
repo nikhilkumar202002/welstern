@@ -17,6 +17,8 @@ export type Treatment = {
   name: string
   category: TreatmentCategory
   short: string
+  /** Optional banner heading on the treatment's own page; falls back to `name`. */
+  heading?: string
   intro: string
   considerations: string[]
   /** Optional client photograph; cards fall back to a labelled art-directed frame. */
@@ -69,8 +71,9 @@ export const treatments: Treatment[] = [
     name: 'Restorative Dentistry',
     category: 'Restorative Dentistry',
     short: 'Rebuilding comfort, function and form.',
+    heading: 'Precision restorative care designed to last.',
     intro:
-      'When teeth are damaged, worn or missing, restorative care can help to bring back comfort and function. Depending on your needs, this may include fillings, crowns, root canal treatment or implants, each explained clearly before you decide.',
+      'Restorative dentistry helps repair worn, damaged, or missing teeth so your smile feels comfortable and functional again. Whether you need fillings, crowns, root canal treatment, or implants, we follow strict international clinical standards—explaining every option clearly and planning care smoothly around your trip.',
     considerations: ['Clinical assessment and imaging where needed', 'Options and alternatives explained', 'Planned follow-up appointments'],
     imageNote: 'Restorative consultation photography',
     featured: true,

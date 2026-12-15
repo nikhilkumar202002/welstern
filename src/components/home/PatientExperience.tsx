@@ -15,7 +15,7 @@ const values: { icon: LucideIcon; t: string; d: string }[] = [
 
 export default function PatientExperience() {
   return (
-    <section aria-labelledby="experience-title" className="section-y bg-beige/60">
+    <section aria-labelledby="experience-title" className="section-y bg-cream">
       <Container>
         {/* Centred heading */}
         <Reveal className="mx-auto max-w-2xl text-center">

@@ -26,7 +26,7 @@ export default function TreatmentDetails() {
       <PageHero
         crumbs={[{ label: 'Treatments', to: '/treatments' }, { label: t.name }]}
         title={t.name}
-        intro={t.short}
+        intro={t.heading ?? t.short}
         aside={!t.confirmed && <PlaceholderTag dark>Proposed content · awaiting clinic review</PlaceholderTag>}
       />
       <section className="section-y bg-white">
@@ -45,7 +45,6 @@ export default function TreatmentDetails() {
             <p className="mt-8 text-[0.85rem] text-muted">Suitability and outcomes vary from person to person. Your dentist will discuss your individual situation, any risks and alternatives before you decide.</p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Button arrow onClick={() => openBooking(t.slug)}>Book a Consultation</Button>
-              <Button variant="text" to="/treatments">All treatments</Button>
             </div>
           </Reveal>
         </Container>

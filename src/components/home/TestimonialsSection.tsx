@@ -49,7 +49,7 @@ export default function TestimonialsSection() {
   const navBtn = 'flex h-12 w-12 items-center justify-center rounded-full border border-forest/20 text-forest transition-colors duration-300 hover:border-forest hover:bg-forest hover:text-ivory disabled:pointer-events-none disabled:opacity-30'
 
   return (
-    <section aria-labelledby="testimonials-title" className="section-y overflow-hidden bg-beige/60">
+    <section aria-labelledby="testimonials-title" className="section-y overflow-hidden bg-cream">
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">

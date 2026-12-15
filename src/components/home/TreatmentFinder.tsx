@@ -31,7 +31,7 @@ export default function TreatmentFinder() {
   const suggestions = current.slugs.map(getTreatment).filter((t): t is NonNullable<typeof t> => Boolean(t))
 
   return (
-    <section aria-labelledby="finder-title" className="section-y bg-ivory">
+    <section aria-labelledby="finder-title" className="section-y bg-cream">
       <Container>
         {/* Heading row: title left, intro right */}
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-8">

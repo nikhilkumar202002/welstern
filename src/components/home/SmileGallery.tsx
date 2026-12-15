@@ -22,7 +22,7 @@ const beforeLook = '[filter:sepia(0.45)_saturate(0.8)_brightness(0.92)_contrast(
 export default function SmileGallery() {
   if (!siteConfig.features.smileGallery) return null
   return (
-    <section aria-labelledby="stories-title" className="section-y border-t border-line bg-ivory">
+    <section aria-labelledby="stories-title" className="section-y border-t border-line bg-cream">
       <Container>
         {/* Heading row: title left, intro right, sharing one baseline */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">

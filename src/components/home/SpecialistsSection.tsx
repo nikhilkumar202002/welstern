@@ -6,7 +6,7 @@ import Reveal from '../common/Reveal'
 
 export default function SpecialistsSection() {
   return (
-    <section aria-labelledby="team-title" className="section-y border-t border-line bg-ivory">
+    <section aria-labelledby="team-title" className="section-y border-t border-line bg-cream">
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-6">

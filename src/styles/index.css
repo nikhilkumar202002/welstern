@@ -30,6 +30,17 @@
 @layer components {
   .container-site { @apply mx-auto w-full px-[20px] md:px-[45px] lg:px-[48px] xl:px-[64px] 2xl:px-[95px]; }
   .section-y { @apply py-16 md:py-24 lg:py-32; }
+  /* Cream sections: ivory marble texture, fixed to the viewport */
+  .bg-cream {
+    background-color: #F8F6F0;
+    background-image: url('../assets/bg/Ivory-Marble-with-Golden-Veins.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+  }
+  /* Touch devices (iOS Safari) don't support fixed backgrounds well */
+  @media (hover: none) { .bg-cream { background-attachment: scroll; } }
   .rule-gold { @apply block h-px w-10 bg-gold; }
   .link-underline {
     background-image: linear-gradient(currentColor, currentColor);

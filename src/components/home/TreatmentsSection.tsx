@@ -7,7 +7,7 @@ import TreatmentCard from '../common/TreatmentCard'
 export default function TreatmentsSection() {
   const featured = treatments.filter((t) => t.featured)
   return (
-    <section aria-labelledby="treatments-title" className="section-y bg-ivory">
+    <section aria-labelledby="treatments-title" className="section-y bg-cream">
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">
