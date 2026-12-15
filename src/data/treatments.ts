@@ -44,9 +44,9 @@ export const treatments: Treatment[] = [
     image: images.sGeneral,
     name: 'General Dentistry',
     category: 'General Dentistry',
-    short: 'Check-ups, cleaning and everyday care for lasting oral health.',
+    short: 'Preventive check-ups, professional hygiene, and everyday care to global clinical standards.',
     intro:
-      'Regular care is the foundation of a healthy smile. Check-ups, professional cleaning and early attention to any concerns help to keep your teeth and gums healthy, in a calm and unhurried setting.',
+      'Regular care is the foundation of a healthy smile. Routine check-ups, professional hygiene, and early attention to any concerns keep your teeth and gums healthy in a calm, comfortable setting.',
     considerations: ['Thorough examination of teeth and gums', 'Professional cleaning where appropriate', 'Personalised home-care advice'],
     imageNote: 'Hygiene appointment photography',
     featured: true,
@@ -57,9 +57,9 @@ export const treatments: Treatment[] = [
     image: images.sCosmetic,
     name: 'Cosmetic Dentistry',
     category: 'Cosmetic Dentistry',
-    short: 'Refining the appearance of your smile, with care and balance.',
+    short: 'Thoughtful aesthetic care designed around natural harmony.',
     intro:
-      'Cosmetic dentistry begins with a conversation about how you would like your smile to look and feel. Options such as whitening, veneers and smile design are discussed in the context of your oral health and personal goals.',
+      'Cosmetic dentistry starts by listening to what bothers you about your smile and what feels natural to you. Whether you are considering whitening, veneers, or a broader smile design, we look at your teeth and gums first, map out realistic options around your visit, and keep every step easy to follow.',
     considerations: ['A detailed conversation about your goals', 'Shade, shape and proportion considered together', 'A proposed plan you can review before deciding'],
     imageNote: 'Smile design consultation',
     featured: true,
@@ -84,9 +84,9 @@ export const treatments: Treatment[] = [
     image: images.sOrtho,
     name: 'Orthodontics',
     category: 'Orthodontics',
-    short: 'Thoughtful alignment for straighter, well-aligned teeth at every age.',
+    short: 'Carefully planned alignment for lasting comfort and a confident smile at every age.',
     intro:
-      'Orthodontic care can gently guide teeth into a better position. Your dentist will explain the approaches that may suit you, including clear aligner options, and what each involves day to day.',
+      'Orthodontic care gently guides teeth into a healthier, more balanced position. Many patients prefer clear aligners for their comfort, discretion, and ease in daily routines—and your dentist will walk you through every suitable option and what it involves day to day',
     considerations: ['Assessment of your bite and alignment', 'Options explained side by side', 'Regular progress reviews'],
     imageNote: 'Aligner lifestyle portrait',
     featured: true,
@@ -99,7 +99,7 @@ export const treatments: Treatment[] = [
     category: 'Pediatric Dentistry',
     short: 'Gentle, reassuring dental care for babies, children and teens.',
     intro:
-      'A positive first experience shapes how children feel about the dentist for years to come. We take time to explain each step in a calm, friendly way, and work with parents to build healthy habits early.',
+      'We know how important it is for parents to trust who is caring for their child. We keep visits calm, gentle, and easy to follow at your child\'s pace—with zero pressure—while partnering with you to protect growing teeth and build healthy habits early.',
     considerations: ['A relaxed introduction to the clinic', 'Check-ups and preventive care for growing teeth', 'Practical advice for parents on home care'],
     imageNote: 'Young patient during a gentle check-up',
     featured: true,
@@ -110,7 +110,7 @@ export const treatments: Treatment[] = [
     image: images.sEmergency,
     name: 'Emergency Dental Care',
     category: 'Emergency Dental Care',
-    short: 'Prompt help for toothache, injuries and broken teeth.',
+    short: 'Timely care for toothache, dental injuries, and broken teeth.',
     intro:
       'Dental problems rarely arrive at a convenient time. If you have severe pain, swelling, a broken or knocked-out tooth, or a lost filling or crown, please call the clinic and we will do our best to see you as soon as possible.',
     considerations: ['Assessment and relief of pain', 'Stabilising the problem as a first step', 'A clear plan for any further treatment'],
