@@ -4,7 +4,7 @@ import ArtFrame from './ArtFrame'
 export default function DoctorCard({ doctor, index }: { doctor: Doctor; index: number }) {
   return (
     <article className="group">
-      <div className="aspect-[3/4] overflow-hidden rounded-sm">
+      <div className="aspect-[3/4] overflow-hidden rounded-lg">
         {doctor.portrait ? (
           <img src={doctor.portrait} alt={doctor.name ? `Portrait of ${doctor.name}` : `Portrait of a ${doctor.specialisation ?? 'dental'} specialist`} loading="lazy" decoding="async" className="h-full w-full object-cover object-top transition-transform duration-700 ease-lux group-hover:scale-[1.03]" />
         ) : (

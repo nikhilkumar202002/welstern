@@ -50,7 +50,7 @@ export default function SmileGallery() {
           </Reveal>
 
           <Reveal delay={0.16} className="md:col-span-2 lg:col-span-4">
-            <blockquote className="flex h-full flex-col justify-between gap-10 rounded-md bg-forest p-8 text-ivory md:p-10">
+            <blockquote className="flex h-full flex-col justify-between gap-10 rounded-lg bg-forest p-8 text-ivory md:p-10">
               <div>
                 <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-gold/20 text-gold-light">
                   <Quote className="h-5 w-5" strokeWidth={1.4} />

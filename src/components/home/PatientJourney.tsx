@@ -46,7 +46,7 @@ export default function PatientJourney() {
                 as="li"
                 key={t}
                 delay={i * 0.08}
-                className={`relative flex flex-col rounded-md border p-6 md:p-7 ${last ? 'border-forest bg-forest text-ivory' : 'border-line bg-ivory text-forest'}`}
+                className={`relative flex flex-col rounded-lg border p-6 md:p-7 ${last ? 'border-forest bg-forest text-ivory' : 'border-line bg-ivory text-forest'}`}
               >
                 <div className="flex items-center justify-between">
                   <span

@@ -46,7 +46,7 @@ export default function AppointmentForm({ defaultTreatment = '', dark, compact, 
 
   if (submitted) {
     return (
-      <div role="status" aria-live="polite" className={`rounded-sm border p-8 md:p-10 ${dark ? 'border-ivory/20 bg-white/5 text-ivory' : 'border-line bg-white'}`}>
+      <div role="status" aria-live="polite" className={`rounded-lg border p-8 md:p-10 ${dark ? 'border-ivory/20 bg-white/5 text-ivory' : 'border-line bg-white'}`}>
         <CheckCircle2 aria-hidden className={`h-8 w-8 ${dark ? 'text-gold-light' : 'text-forest'}`} strokeWidth={1.2} />
         <p className={`mt-5 text-[0.7rem] font-medium uppercase tracking-[0.22em] ${dark ? 'text-gold-light' : 'text-gold-deep'}`}>Demonstration only</p>
         <h3 className={`mt-3 font-serif text-3xl ${dark ? 'text-ivory' : 'text-forest'}`}>Thank you. This is a preview confirmation.</h3>

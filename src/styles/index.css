@@ -44,3 +44,7 @@
   .field[aria-invalid='true'] { @apply border-red-700 focus:ring-red-700; }
   .label { @apply mb-2 block text-[0.8rem] font-medium uppercase tracking-[0.14em] text-forest; }
 }
+
+/* Section heading sizes on larger screens (base 40px + weight set in tailwind.config.js) */
+@media (min-width: 768px) { .text-display { font-size: 3rem; } }
+@media (min-width: 1024px) { .text-display { font-size: 3.5rem; } }

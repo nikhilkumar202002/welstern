@@ -54,7 +54,7 @@ export default function TreatmentFinder() {
               return (
                 <label
                   key={o.id}
-                  className={`group relative flex min-h-[150px] cursor-pointer flex-col justify-between rounded-md border p-5 transition-all duration-300 ease-lux has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-gold md:min-h-[170px] md:p-6 ${
+                  className={`group relative flex min-h-[150px] cursor-pointer flex-col justify-between rounded-lg border p-5 transition-all duration-300 ease-lux has-[:focus-visible]:outline has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-gold md:min-h-[170px] md:p-6 ${
                     i === options.length - 1 ? 'col-span-2 md:col-span-1' : ''
                   } ${selected ? 'border-forest bg-forest text-ivory shadow-[0_18px_40px_-24px_rgba(9,44,37,0.6)]' : 'border-line bg-white text-forest hover:-translate-y-0.5 hover:border-gold/60'}`}
                 >
@@ -62,9 +62,6 @@ export default function TreatmentFinder() {
                   <span className="flex items-start justify-between">
                     <span aria-hidden className={`flex h-11 w-11 items-center justify-center rounded-full transition-colors duration-300 ${selected ? 'bg-gold/20 text-gold-light' : 'bg-ivory text-gold-deep group-hover:bg-beige'}`}>
                       <Icon className="h-5 w-5" strokeWidth={1.4} />
-                    </span>
-                    <span aria-hidden className={`text-[0.75rem] font-medium tracking-[0.18em] ${selected ? 'text-gold-light' : 'text-muted'}`}>
-                      {String(i + 1).padStart(2, '0')}
                     </span>
                   </span>
                   <span className="mt-6 font-serif text-[1.0625rem] leading-snug md:text-[1.125rem]">{o.label}</span>
@@ -75,7 +72,7 @@ export default function TreatmentFinder() {
         </fieldset>
 
         {/* Result panel */}
-        <div className="mt-4 overflow-hidden rounded-md bg-white lg:mt-5" aria-live="polite">
+        <div className="mt-4 overflow-hidden rounded-lg bg-white lg:mt-5" aria-live="polite">
           <AnimatePresence mode="wait">
             <motion.div
               key={active}
@@ -101,7 +98,7 @@ export default function TreatmentFinder() {
                 {suggestions.map((t, i) => (
                   <li key={t.slug}>
                     <Link to={`/treatments/${t.slug}`} className="group block h-full focus-visible:outline-offset-4">
-                      <div className="relative aspect-[4/3] overflow-hidden rounded-sm bg-beige">
+                      <div className="relative aspect-[4/3] overflow-hidden rounded-lg bg-beige">
                         {t.image ? (
                           <ImageReveal image={t.image} className="h-full" sizes="(min-width:1280px) 20vw, (min-width:640px) 40vw, 100vw" zoomOnHover />
                         ) : (

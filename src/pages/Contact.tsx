@@ -18,7 +18,7 @@ export default function Contact() {
             <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Our clinics</p>
             <div className="mt-6 space-y-4">
               {c.locations.map((loc) => (
-                <div key={loc.name} className="rounded-md border border-line bg-ivory p-6">
+                <div key={loc.name} className="rounded-lg border border-line bg-ivory p-6">
                   <p className="font-serif text-[1.375rem] leading-tight text-forest">{loc.name}</p>
                   <div className="mt-4 flex gap-3 text-[0.9375rem] leading-normal text-ink/80">
                     <MapPin aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-gold-deep" strokeWidth={1.5} />
@@ -32,7 +32,7 @@ export default function Contact() {
               ))}
             </div>
             {c.hours && (
-              <div className="mt-4 flex gap-3 rounded-md border border-line p-6">
+              <div className="mt-4 flex gap-3 rounded-lg border border-line p-6">
                 <Clock aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-gold-deep" strokeWidth={1.5} />
                 <div>
                   <p className="text-[0.75rem] font-medium uppercase tracking-[0.2em] text-muted">Working hours</p>
@@ -41,7 +41,7 @@ export default function Contact() {
               </div>
             )}
           </Reveal>
-          <Reveal delay={0.08} className="rounded-sm bg-ivory p-6 sm:p-10 lg:col-span-7 lg:col-start-6 lg:p-12">
+          <Reveal delay={0.08} className="rounded-lg bg-ivory p-6 sm:p-10 lg:col-span-7 lg:col-start-6 lg:p-12">
             <h2 className="mb-8 text-display text-forest">Request a consultation</h2>
             <AppointmentForm />
           </Reveal>

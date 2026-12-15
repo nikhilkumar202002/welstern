@@ -19,7 +19,7 @@ export default function BeforeAfter({ before, after, label, aspect = 'aspect-[4/
   const id = useId()
   return (
     <figure>
-      <div className={`relative ${aspect} select-none overflow-hidden rounded-md`}>
+      <div className={`relative ${aspect} select-none overflow-hidden rounded-lg`}>
         <div className="absolute inset-0">
           {after ? <img src={after} alt={`After: ${label}`} className="h-full w-full object-cover" /> : <ArtFrame label="After image" note="Awaiting approval" tone="ivory" monogram={false} className="h-full" />}
         </div>

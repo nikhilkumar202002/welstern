@@ -83,7 +83,7 @@ export default function TestimonialsSection() {
                 aria-label={`${i + 1} of ${testimonials.length}`}
                 className="w-[85%] shrink-0 snap-start sm:w-[calc((100%-1.5rem)/2)] lg:w-[calc((100%-4.5rem)/4)]"
               >
-                <figure className="flex h-full flex-col justify-between gap-10 rounded-md bg-white p-8 md:p-10 lg:p-8">
+                <figure className="flex h-full flex-col justify-between gap-10 rounded-lg bg-white p-8 md:p-10 lg:p-8">
                   <div>
                     <div className="flex items-center justify-between">
                       <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-beige text-gold-deep">

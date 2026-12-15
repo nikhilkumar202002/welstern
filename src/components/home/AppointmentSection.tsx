@@ -16,7 +16,7 @@ export default function AppointmentSection() {
             ))}
           </ul>
         </Reveal>
-        <Reveal delay={0.1} className="rounded-sm bg-ivory p-6 sm:p-10 lg:col-span-7 lg:p-12">
+        <Reveal delay={0.1} className="rounded-lg bg-ivory p-6 sm:p-10 lg:col-span-7 lg:p-12">
           <AppointmentForm />
         </Reveal>
       </Container>

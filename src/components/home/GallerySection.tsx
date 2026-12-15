@@ -36,7 +36,7 @@ export default function GallerySection() {
                 image={image}
                 sizes="(min-width:1024px) 25vw, 50vw"
                 zoomOnHover
-                className="aspect-[4/5] rounded-md"
+                className="aspect-[4/5] rounded-lg"
               />
             </Reveal>
           ))}

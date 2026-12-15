@@ -38,7 +38,7 @@ export default function TechnologySection() {
 
         {/* Bento: large image + detail image + CTA tile */}
         <div className="mt-14 grid gap-4 lg:mt-16 lg:grid-cols-12 lg:grid-rows-2">
-          <Reveal className="relative min-h-[340px] overflow-hidden rounded-md md:min-h-[440px] lg:col-span-7 lg:row-span-2 lg:min-h-[560px]">
+          <Reveal className="relative min-h-[340px] overflow-hidden rounded-lg md:min-h-[440px] lg:col-span-7 lg:row-span-2 lg:min-h-[560px]">
             <ParallaxImage image={images.technology} sizes="(min-width:1024px) 56vw, 100vw" strength={14} className="absolute inset-0 h-full w-full" />
             <div aria-hidden className="absolute inset-0 bg-gradient-to-t from-forest-deep/90 via-forest-deep/20 to-transparent" />
             <div className="absolute inset-x-0 bottom-0 p-6 md:p-10">
@@ -48,11 +48,11 @@ export default function TechnologySection() {
             </div>
           </Reveal>
 
-          <Reveal delay={0.08} className="relative min-h-[260px] overflow-hidden rounded-md lg:col-span-5">
+          <Reveal delay={0.08} className="relative min-h-[260px] overflow-hidden rounded-lg lg:col-span-5">
             <ImageReveal image={images.technologyDetail} sizes="(min-width:1024px) 40vw, 100vw" className="absolute inset-0 h-full w-full" />
           </Reveal>
 
-          <Reveal delay={0.14} className="flex flex-col justify-between gap-8 rounded-md bg-gold p-8 text-forest-deep md:p-10 lg:col-span-5">
+          <Reveal delay={0.14} className="flex flex-col justify-between gap-8 rounded-lg bg-gold p-8 text-forest-deep md:p-10 lg:col-span-5">
             <div>
               <p className="text-[0.75rem] font-medium uppercase tracking-[0.22em] text-forest-deep/70">Our approach</p>
               <p className="mt-4 max-w-sm font-serif text-[1.5rem] leading-tight">
@@ -72,7 +72,7 @@ export default function TechnologySection() {
               as="li"
               key={t}
               delay={i * 0.06}
-              className="group rounded-md border border-ivory/10 bg-white/[0.03] p-6 transition-colors duration-300 hover:border-gold/40 hover:bg-white/[0.06] md:p-7"
+              className="group rounded-lg border border-ivory/10 bg-white/[0.03] p-6 transition-colors duration-300 hover:border-gold/40 hover:bg-white/[0.06] md:p-7"
             >
               <div className="flex items-center justify-between">
                 <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-gold/15 text-gold-light">

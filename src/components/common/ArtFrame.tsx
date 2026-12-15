@@ -23,7 +23,7 @@ export default function ArtFrame({ label, note = 'Photography to follow', tone =
   const dark = tone === 'forest'
   return (
     <div role="img" aria-label={`Placeholder: ${label}. ${note}.`} className={`relative isolate overflow-hidden ${tones[tone]} ${className}`}>
-      <div aria-hidden className={`absolute inset-3 border ${dark ? 'border-gold-light/30' : 'border-gold/35'} md:inset-4`} />
+      <div aria-hidden className={`absolute inset-3 border rounded-md ${dark ? 'border-gold-light/30' : 'border-gold/35'} md:inset-4`} />
       {monogram && (
         <span aria-hidden className={`pointer-events-none absolute -bottom-[0.18em] -right-[0.04em] select-none font-serif leading-none ${dark ? 'text-white/[0.05]' : 'text-forest/[0.05]'}`} style={{ fontSize: 'min(70vw, 22rem)' }}>
           W

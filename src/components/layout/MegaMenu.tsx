@@ -36,7 +36,7 @@ export default function MegaMenu({ id, onNavigate }: Props) {
           ))}
         </ul>
         <Link to="/treatments/cosmetic-dentistry" onClick={onNavigate} className="group col-span-3 block">
-          <div className="aspect-[4/5] overflow-hidden rounded-sm">
+          <div className="aspect-[4/5] overflow-hidden rounded-lg">
             <img src={images.sCosmetic.src} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-lux group-hover:scale-[1.04]" />
           </div>
           <p className="mt-4 text-[0.68rem] font-medium uppercase tracking-[0.2em] text-muted">Featured</p>

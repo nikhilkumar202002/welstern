@@ -27,7 +27,7 @@ export default function MobileBookingBar() {
         >
           {phone && <a href={`tel:${phone.replace(/\s/g, '')}`} aria-label="Call the clinic" className="flex h-12 w-12 items-center justify-center rounded-full border border-line text-forest"><Phone className="h-5 w-5" strokeWidth={1.4} /></a>}
           {whatsapp && <a href={`https://wa.me/${whatsapp.replace(/\D/g, '')}`} aria-label="Message on WhatsApp" className="flex h-12 w-12 items-center justify-center rounded-full border border-line text-forest"><MessageCircle className="h-5 w-5" strokeWidth={1.4} /></a>}
-          <button type="button" onClick={() => openBooking()} className="flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-forest text-[0.78rem] font-medium uppercase tracking-[0.16em] text-white">
+          <button type="button" onClick={() => openBooking()} className="flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-forest text-[14px] font-medium uppercase tracking-[0.16em] text-white">
             <CalendarDays aria-hidden className="h-4 w-4" strokeWidth={1.4} />
             Book a Consultation
           </button>

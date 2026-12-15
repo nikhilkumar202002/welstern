@@ -11,7 +11,7 @@ export default function TreatmentsSection() {
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">
-            <h2 id="treatments-title" className="text-display font-semibold md:text-[3rem] lg:text-[3.5rem]">Expert Care for <br className="hidden sm:block" /><em className="text-gold-deep">Every Kind of Smile.</em></h2>
+            <h2 id="treatments-title" className="text-display">Expert Care for <br className="hidden sm:block" /><em className="text-gold-deep">Every Kind of Smile.</em></h2>
           </Reveal>
           <Reveal delay={0.1} className="lg:col-span-4 lg:col-start-9">
             <p className="text-[1.0625rem] leading-normal text-muted">Explore personalised dental treatments designed around your oral health, comfort, and individual goals.</p>

@@ -32,18 +32,18 @@ export default function PatientExperience() {
         {/* Staggered image row */}
         <div className="mt-14 grid grid-cols-2 items-center gap-4 md:gap-6 lg:mt-16 lg:grid-cols-12">
           <Reveal delay={0.08} className="lg:col-span-3 lg:self-end">
-            <ImageReveal image={images.experienceMirror} sizes="(min-width:1024px) 22vw, 50vw" className="aspect-[4/5] rounded-md" />
+            <ImageReveal image={images.experienceMirror} sizes="(min-width:1024px) 22vw, 50vw" className="aspect-[4/5] rounded-lg" />
           </Reveal>
           <Reveal className="order-first col-span-2 lg:order-none lg:col-span-6">
-            <ParallaxImage image={images.experienceLarge} sizes="(min-width:1024px) 48vw, 100vw" strength={14} className="aspect-[16/11] rounded-md lg:aspect-[5/4]" />
+            <ParallaxImage image={images.experienceLarge} sizes="(min-width:1024px) 48vw, 100vw" strength={14} className="aspect-[16/11] rounded-lg lg:aspect-[5/4]" />
           </Reveal>
           <Reveal delay={0.16} className="lg:col-span-3 lg:self-start">
-            <ImageReveal image={images.experienceCare} sizes="(min-width:1024px) 22vw, 50vw" className="aspect-[4/5] rounded-md" />
+            <ImageReveal image={images.experienceCare} sizes="(min-width:1024px) 22vw, 50vw" className="aspect-[4/5] rounded-lg" />
           </Reveal>
         </div>
 
         {/* Values row */}
-        <dl className="mt-14 grid gap-px overflow-hidden rounded-md bg-forest/10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
+        <dl className="mt-14 grid gap-px overflow-hidden rounded-lg bg-forest/10 sm:grid-cols-2 lg:mt-16 lg:grid-cols-4">
           {values.map(({ icon: Icon, t, d }, i) => (
             <Reveal key={t} delay={i * 0.06} className="bg-ivory p-6 md:p-8">
               <span aria-hidden className="flex h-11 w-11 items-center justify-center rounded-full bg-beige text-gold-deep">

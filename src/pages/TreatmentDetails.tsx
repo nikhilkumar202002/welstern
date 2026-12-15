@@ -32,7 +32,7 @@ export default function TreatmentDetails() {
       <section className="section-y bg-white">
         <Container className="grid gap-14 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-5">
-            {t.image ? <ImageReveal image={t.image} className="aspect-[4/5] rounded-sm" /> : <ArtFrame label={t.imageNote} className="aspect-[4/5] rounded-sm" />}
+            {t.image ? <ImageReveal image={t.image} className="aspect-[4/5] rounded-lg" /> : <ArtFrame label={t.imageNote} className="aspect-[4/5] rounded-lg" />}
           </div>
           <Reveal className="lg:col-span-6 lg:col-start-7">
             <p className="font-serif text-[clamp(1.6rem,1.2rem+1vw,2.2rem)] leading-snug text-forest">{t.intro}</p>
