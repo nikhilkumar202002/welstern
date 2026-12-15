@@ -9,7 +9,7 @@ export default function Book() {
   const [params] = useSearchParams()
   return (
     <>
-      <PageHero crumbs={[{ label: 'Book a Consultation' }]} title={<>Your journey to a <em className="text-gold-deep">confident smile begins here.</em></>} intro="Take the first step towards personalised dental care. Let us help you explore the right treatment options for your smile." />
+      <PageHero crumbs={[{ label: 'Book a Consultation' }]} title={<>Your journey to a <em className="text-gold-deep">confident smile begins here.</em></>} intro="Take the first step towards personalised dental care. We can help you explore the right treatment options for your smile at your own pace." />
       <section className="section-y bg-white">
         <Container className="max-w-4xl">
           <AppointmentForm defaultTreatment={params.get('treatment') ?? ''} />

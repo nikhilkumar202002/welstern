@@ -7,8 +7,8 @@ import Reveal from '../common/Reveal'
 const steps: { icon: LucideIcon; t: string; d: string }[] = [
   { icon: MessageCircle, t: 'Initial Consultation', d: 'A relaxed first conversation about your concerns, history and goals.' },
   { icon: Stethoscope, t: 'Personalised Assessment', d: 'A careful examination, with findings explained clearly.' },
-  { icon: ClipboardList, t: 'Treatment Planning', d: 'Options presented side by side, with time to consider them.' },
-  { icon: Sparkles, t: 'Treatment & Follow-up', d: 'Care delivered at your pace, with thoughtful aftercare.' },
+  { icon: ClipboardList, t: 'Treatment Planning', d: 'A clear look at your options side by side, so you have time to ask questions and choose what feels right.' },
+  { icon: Sparkles, t: 'Treatment & Follow-up', d: 'Care delivered at a comfortable pace, with thoughtful follow-up.' },
 ]
 
 export default function PatientJourney() {
@@ -28,7 +28,7 @@ export default function PatientJourney() {
           </Reveal>
           <Reveal delay={0.08} className="lg:col-span-5 lg:col-start-8">
             <p className="text-[1.0625rem] leading-normal text-muted">
-              Four clear steps, each explained before it begins, so you always know where you are and what comes next.
+              Four clear steps, each explained upfront so you always know where you stand and what comes next.
             </p>
             <Button className="mt-6" variant="primary" arrow onClick={() => openBooking()}>Start With a Consultation</Button>
           </Reveal>

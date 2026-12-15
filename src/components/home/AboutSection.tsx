@@ -20,8 +20,8 @@ export default function AboutSection() {
           <Reveal className="lg:col-span-6">
             <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">About Weltstern Dental</p>
             <h2 id="about-title" className="mt-4 text-display">
-              Where Dentistry Becomes <br className="hidden md:block" />
-              <span className="text-gold-deep">an Art of Care.</span>
+              Thoughtful dentistry, <br className="hidden md:block" />
+              <span className="text-gold-deep">shaped around you</span>
             </h2>
           </Reveal>
           <Reveal delay={0.08} className="lg:col-span-6">

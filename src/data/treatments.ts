@@ -112,7 +112,7 @@ export const treatments: Treatment[] = [
     category: 'Emergency Dental Care',
     short: 'Timely care for toothache, dental injuries, and broken teeth.',
     intro:
-      'Dental problems rarely arrive at a convenient time. If you have severe pain, swelling, a broken or knocked-out tooth, or a lost filling or crown, please call the clinic and we will do our best to see you as soon as possible.',
+      'Dental problems rarely arrive at a convenient time. If you have severe pain, swelling, a broken or knocked-out tooth, or a lost filling or crown, please call the clinic right away and we will do our best to see you as soon as possible.',
     considerations: ['Assessment and relief of pain', 'Stabilising the problem as a first step', 'A clear plan for any further treatment'],
     imageNote: 'Clinician preparing for an urgent appointment',
     featured: true,
