@@ -34,7 +34,7 @@ export default function Header() {
 
   return (
     <>
-      <a href="#main" className="sr-only z-[90] rounded-sm bg-forest px-4 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
+      <a href="#main" className="sr-only z-[90] rounded-full bg-forest px-4 py-3 text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to content</a>
 
       {/* Slim top bar: scrolls away naturally */}
       <div className="hidden border-b border-gold/30 bg-forest-deep text-ivory lg:block">

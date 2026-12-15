@@ -84,7 +84,7 @@ export default function Legal({ kind }: { kind: 'privacy' | 'terms' }) {
             <div className="mt-14 rounded-md bg-ivory p-8 md:p-10">
               <p className="font-serif text-[1.25rem] leading-tight text-forest">Questions about this page?</p>
               <p className="mt-2 text-[1.0625rem] leading-normal text-muted">Our team is happy to help. Get in touch and we will respond as promptly as we can.</p>
-              <Link to="/contact" className="mt-5 inline-flex min-h-[48px] items-center rounded-sm bg-forest px-7 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-white transition-colors hover:bg-forest-deep">
+              <Link to="/contact" className="mt-5 inline-flex min-h-[48px] items-center rounded-full bg-forest px-7 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-white transition-colors hover:bg-forest-deep">
                 Contact us
               </Link>
             </div>

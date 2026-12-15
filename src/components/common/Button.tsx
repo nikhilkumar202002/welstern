@@ -21,11 +21,11 @@ const base =
   'group inline-flex whitespace-nowrap items-center justify-center gap-3 font-sans text-[0.78rem] font-semibold uppercase tracking-normal transition-all duration-300 ease-lux disabled:cursor-not-allowed disabled:opacity-60'
 
 const variants: Record<Variant, string> = {
-  primary: 'min-h-[52px] rounded-sm bg-forest px-7 text-white hover:bg-forest-deep',
-  gold: 'min-h-[52px] rounded-sm bg-gold px-7 text-forest-deep hover:bg-gold-light',
-  outline: 'min-h-[52px] rounded-sm border border-forest/30 px-7 text-forest hover:border-forest hover:bg-forest hover:text-white',
-  light: 'min-h-[52px] rounded-sm bg-ivory px-7 text-forest-deep hover:bg-white',
-  outlineLight: 'min-h-[52px] rounded-sm border border-ivory/40 px-7 text-ivory hover:border-gold-light hover:text-gold-light',
+  primary: 'min-h-[52px] rounded-full bg-forest px-7 text-white hover:bg-forest-deep',
+  gold: 'min-h-[52px] rounded-full bg-gold px-7 text-forest-deep hover:bg-gold-light',
+  outline: 'min-h-[52px] rounded-full border border-forest/30 px-7 text-forest hover:border-forest hover:bg-forest hover:text-white',
+  light: 'min-h-[52px] rounded-full bg-ivory px-7 text-forest-deep hover:bg-white',
+  outlineLight: 'min-h-[52px] rounded-full border border-ivory/40 px-7 text-ivory hover:border-gold-light hover:text-gold-light',
   text: 'min-h-[44px] text-forest hover:text-gold-deep',
   textLight: 'min-h-[44px] text-ivory hover:text-gold-light',
 }

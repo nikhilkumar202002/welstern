@@ -17,9 +17,6 @@ export default function TreatmentCard({ treatment, index }: Props) {
         ) : (
           <ArtFrame label={treatment.imageNote} tone={tones[index % 3]} className="h-full transition-transform duration-700 ease-lux group-hover:scale-[1.03]" />
         )}
-        <span className="absolute left-5 top-5 font-serif text-sm text-forest/70 mix-blend-multiply" aria-hidden>
-          {String(index + 1).padStart(2, '0')}
-        </span>
       </div>
       <div className="mt-6 flex items-start justify-between gap-6 border-t border-line pt-5">
         <div>
