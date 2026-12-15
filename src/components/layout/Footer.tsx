@@ -47,6 +47,13 @@ export default function Footer() {
                     {loc.addressLines.map((l) => <p key={l}>{l}</p>)}
                   </div>
                   <p className="mt-3"><a href={`tel:${loc.phone.replace(/\s/g, '')}`} className={linkCls}>{loc.phone}</a></p>
+                  {loc.mapUrl && (
+                    <p className="mt-2">
+                      <a href={loc.mapUrl} target="_blank" rel="noopener noreferrer" className={linkCls} aria-label={`Get directions to our ${loc.name} clinic on Google Maps (opens in a new tab)`}>
+                        Get directions
+                      </a>
+                    </p>
+                  )}
                 </address>
               ))}
             </div>

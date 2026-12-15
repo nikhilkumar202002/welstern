@@ -24,7 +24,7 @@ export default function PageHero({ title, intro, crumbs = [], aside, image = ima
       {/* fine gold frame */}
       <div aria-hidden className="pointer-events-none absolute inset-4 -z-10 hidden border border-gold/25 md:block lg:inset-6" />
 
-      <Container className="grid min-h-[440px] gap-10 pb-16 pt-10 md:min-h-[520px] md:pb-24 md:pt-14 lg:grid-cols-12 lg:items-end">
+      <Container className="grid min-h-[440px] gap-10 pb-16 pt-10 md:min-h-[460px] 2xl:min-h-[520px] md:pb-24 md:pt-14 lg:grid-cols-12 lg:items-end">
         <div className="flex flex-col justify-between gap-12 lg:col-span-8 lg:self-stretch">
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center gap-2 text-[0.72rem] uppercase tracking-[0.18em] text-ivory/70">

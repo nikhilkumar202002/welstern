@@ -50,11 +50,11 @@ export default function Header() {
           </p>
           <div className="flex items-center gap-6 uppercase">
             {siteConfig.contact.locations.map((loc) => (
-              <a key={loc.name} href={`tel:${loc.phone.replace(/\s/g, '')}`} className="hidden hover:text-gold-light lg:inline">
+              <a key={loc.name} href={`tel:${loc.phone.replace(/\s/g, '')}`} className="hidden whitespace-nowrap hover:text-gold-light xl:inline">
                 <span className="text-gold-light">{loc.name}</span> {loc.phone}
               </a>
             ))}
-            <Link to="/contact" className="link-underline hover:text-gold-light">Patient assistance</Link>
+            <Link to="/contact" className="link-underline whitespace-nowrap hover:text-gold-light">Patient assistance</Link>
           </div>
         </Container>
       </div>
@@ -63,13 +63,13 @@ export default function Header() {
         className={`sticky top-0 z-50 border-b transition-all duration-500 ease-lux ${scrolled ? 'border-gold/30 bg-forest/95 shadow-[0_14px_40px_-24px_rgba(9,44,37,0.8)] backdrop-blur-md' : 'border-gold/20 bg-forest'}`}
         onMouseLeave={scheduleClose}
       >
-        <Container className={`flex items-center justify-between gap-6 transition-all duration-500 ease-lux ${scrolled ? 'h-[72px]' : 'h-[76px] lg:h-[96px]'}`}>
+        <Container className={`flex items-center justify-between gap-6 transition-all duration-500 ease-lux ${scrolled ? 'h-[72px]' : 'h-[76px] lg:h-[84px] 2xl:h-[96px]'}`}>
           <Link to="/" aria-label="Weltstern Dental: home" className="shrink-0">
             <Logo dark />
           </Link>
 
           <nav aria-label="Primary" className="hidden lg:block">
-            <ul className="flex items-center gap-5 xl:gap-10">
+            <ul className="flex items-center gap-5 xl:gap-7 2xl:gap-10">
               {siteConfig.nav.map((item) =>
                 item.to === '/treatments' ? (
                   <li key={item.to} onMouseEnter={openMega}>

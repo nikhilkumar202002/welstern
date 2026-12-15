@@ -37,7 +37,7 @@ export default function HeroSection() {
       aria-labelledby="hero-title"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className="relative isolate flex min-h-[600px] items-end overflow-hidden bg-forest-deep text-ivory h-[calc(100svh-76px)] lg:h-[calc(100svh-136px)] lg:max-h-[960px]"
+      className="relative isolate flex min-h-[600px] items-end overflow-hidden bg-forest-deep text-ivory h-[calc(100svh-76px)] lg:h-[calc(100svh-128px)] 2xl:h-[calc(100svh-140px)] lg:max-h-[960px]"
     >
       {/* Slides: crossfade with a slow zoom, inside a scroll-parallax layer */}
       <motion.div aria-hidden style={reduce ? undefined : { y: bgY }} className="absolute inset-x-0 -top-[12%] -z-20 h-[124%]">

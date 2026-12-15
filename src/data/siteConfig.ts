@@ -58,13 +58,14 @@ export const siteConfig = {
         name: 'Kochi',
         addressLines: ['Second Floor, Keyhole Clinic', 'Metro Pillar No. 448, Edapally P.O.', 'Kochi, Kerala, India – 682024'],
         phone: '+91 8878478488',
+        mapUrl: 'https://maps.app.goo.gl/JQ86vtZVzfBj5Xze6',
       },
       {
         name: 'Bengaluru',
         addressLines: ['First Floor, Eden by MH, New Diagonal Road', 'Opp. Traffic Police Station, 4th Block, Jayanagar', 'Bengaluru, Karnataka – 560011'],
         phone: '+91 8008009043',
       },
-    ] as { name: string; addressLines: string[]; phone: string }[],
+    ] as { name: string; addressLines: string[]; phone: string; mapUrl?: string }[],
   },
 
   /** Social links: add only verified profile URLs. */
