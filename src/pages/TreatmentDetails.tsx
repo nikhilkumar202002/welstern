@@ -26,20 +26,21 @@ export default function TreatmentDetails() {
       <PageHero
         crumbs={[{ label: 'Treatments', to: '/treatments' }, { label: t.name }]}
         title={t.name}
+        large
         intro={t.heading ?? t.short}
         aside={!t.confirmed && <PlaceholderTag dark>Proposed content · awaiting clinic review</PlaceholderTag>}
       />
       <section className="section-y bg-white">
-        <Container className="grid gap-14 lg:grid-cols-12 lg:gap-8">
+        <Container className="grid gap-14 lg:grid-cols-12 lg:items-center lg:gap-8">
           <div className="lg:col-span-5">
             {t.image ? <ImageReveal image={t.image} className="aspect-[4/5] rounded-lg" /> : <ArtFrame label={t.imageNote} className="aspect-[4/5] rounded-lg" />}
           </div>
           <Reveal className="lg:col-span-6 lg:col-start-7">
-            <p className="font-serif text-[clamp(1.6rem,1.2rem+1vw,2.2rem)] leading-snug text-forest">{t.intro}</p>
+            <p className="font-serif text-[clamp(1.35rem,1.1rem+0.6vw,1.75rem)] leading-snug text-forest">{t.intro}</p>
             <h2 className="mt-12 font-sans text-[0.75rem] font-medium uppercase tracking-[0.22em] text-gold-deep">What your consultation includes</h2>
             <ul className="mt-4 border-t border-line">
-              {t.considerations.map((c) => (
-                <li key={c} className="border-b border-line py-5 text-ink/85">{c}</li>
+              {t.considerations.map((c, i) => (
+                <li key={c} className="flex gap-5 border-b border-line py-5"><span className="font-serif text-gold-deep">0{i + 1}</span><span className="text-ink/85">{c}</span></li>
               ))}
             </ul>
             <p className="mt-8 text-[0.85rem] text-muted">Suitability and outcomes vary from person to person. Your dentist will discuss your individual situation, any risks and alternatives before you decide.</p>

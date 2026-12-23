@@ -12,9 +12,11 @@ type Props = {
   aside?: ReactNode
   /** Banner photo; defaults to the site hero image. */
   image?: SiteImage
+  /** Larger title and intro text (used on treatment detail pages). */
+  large?: boolean
 }
 
-export default function PageHero({ title, intro, crumbs = [], aside, image = images.heroBanner }: Props) {
+export default function PageHero({ title, intro, crumbs = [], aside, image = images.heroBanner, large = false }: Props) {
   return (
     <section className="relative isolate overflow-hidden bg-forest-deep text-ivory">
       <ParallaxImage image={image} mode="hero" strength={18} priority sizes="100vw" className="absolute inset-0 -z-20" imgClassName="object-[62%_center]" />
@@ -38,8 +40,8 @@ export default function PageHero({ title, intro, crumbs = [], aside, image = ima
             </ol>
           </nav>
           <Reveal>
-            <h1 className="text-[45px] leading-[1.1] text-ivory [&_em]:!text-gold-light">{title}</h1>
-            {intro && <p className="mt-8 max-w-2xl text-lg leading-relaxed text-ivory/80">{intro}</p>}
+            <h1 className={`${large ? 'text-[2.75rem] md:text-[3.75rem] lg:text-[4.5rem]' : 'text-[45px]'} leading-[1.1] text-ivory [&_em]:!text-gold-light`}>{title}</h1>
+            {intro && <p className={`mt-8 max-w-2xl ${large ? 'text-lg md:text-xl' : 'text-lg'} leading-relaxed text-ivory/80`}>{intro}</p>}
           </Reveal>
         </div>
         {aside && <div className="lg:col-span-4">{aside}</div>}
