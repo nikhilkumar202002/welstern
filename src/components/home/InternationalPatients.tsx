@@ -18,7 +18,7 @@ export default function InternationalPatients() {
     <section aria-labelledby="intl-title" className="section-y bg-white">
       <Container className="grid items-center gap-14 lg:grid-cols-12 lg:gap-8">
         <Reveal className="lg:col-span-6 lg:order-2 lg:col-start-7">
-          <h2 id="intl-title" className="text-display">Exceptional Care, <br /><em className="text-gold-deep">Wherever You Call Home.</em></h2>
+          <h2 id="intl-title" className="text-display">Seamless Dental Care, <br /><em className="text-gold-deep">Planned Around Your Trip.</em></h2>
           <p className="mt-8 max-w-lg text-muted">For patients visiting from abroad, we aim to make planning straightforward and communication clear, before, during and after your visit.</p>
           <ul className="mt-10 grid gap-x-8 border-t border-line sm:grid-cols-2">
             {items.map((it) => (

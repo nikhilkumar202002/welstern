@@ -64,7 +64,7 @@ export default function AppointmentForm({ defaultTreatment = '', dark, compact, 
   const err = (k: keyof FormValues) => (errors[k] ? { 'aria-invalid': true as const, 'aria-describedby': id(`${k}-err`) } : {})
 
   return (
-    <form noValidate onSubmit={handleSubmit(onSubmit)} className={`grid md:grid-cols-2 ${compact ? 'gap-4' : 'gap-6'}`} aria-describedby={id('note')}>
+    <form noValidate onSubmit={handleSubmit(onSubmit)} className={`grid md:grid-cols-2 ${compact ? 'gap-4' : 'gap-6'}`}>
       <div className="md:col-span-2">
         <label htmlFor={id('fullName')} className={labelCls}>Full name</label>
         <input id={id('fullName')} className={fieldCls} autoComplete="name" {...err('fullName')} {...register('fullName', { required: 'Please enter your full name.', minLength: { value: 2, message: 'Please enter your full name.' } })} />
@@ -110,7 +110,6 @@ export default function AppointmentForm({ defaultTreatment = '', dark, compact, 
         <Button type="submit" variant={dark ? 'light' : 'primary'} arrow disabled={isSubmitting}>
           {isSubmitting ? 'Sending…' : 'Request a Consultation'}
         </Button>
-        <p id={id('note')} className={`text-[0.8rem] ${dark ? 'text-ivory/60' : 'text-muted'}`}>Preview form · no data is sent or stored.</p>
       </div>
     </form>
   )
