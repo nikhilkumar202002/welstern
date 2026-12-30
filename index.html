@@ -14,8 +14,35 @@
     <meta property="og:description" content="A personalised approach to modern dentistry from Weltstern." />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23123D34'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' fill='%23D8C49B' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E" />
+    <!-- Preloader: inline so it shows before the app loads. Hidden by src/lib/preloader.ts -->
+    <style>
+      #preloader {
+        position: fixed; inset: 0; z-index: 9999; touch-action: none;
+        display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+        background: #123D34;
+        transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), visibility 600ms;
+        /* Safety net: clears itself if the app script never runs */
+        animation: preloader-out 600ms 10s forwards;
+      }
+      #preloader.is-done { opacity: 0; visibility: hidden; pointer-events: none; }
+      #preloader img { width: min(300px, 64vw); height: auto; animation: preloader-logo 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      #preloader span { position: relative; width: 120px; height: 2px; overflow: hidden; background: rgba(216, 196, 155, 0.25); }
+      #preloader span::after { content: ''; position: absolute; inset: 0; background: #D8C49B; animation: preloader-line 1.3s ease-in-out infinite; }
+      @keyframes preloader-logo { from { opacity: 0; transform: translateY(10px); } }
+      @keyframes preloader-line { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+      @keyframes preloader-out { to { opacity: 0; visibility: hidden; } }
+      @media (prefers-reduced-motion: reduce) {
+        #preloader img { animation: none; }
+        #preloader span::after { animation: none; }
+      }
+    </style>
+    <noscript><style>#preloader { display: none; }</style></noscript>
   </head>
   <body>
+    <div id="preloader" role="status" aria-label="Loading Weltstern Dental" data-lenis-prevent>
+      <img src="/src/assets/logos/weltstern-logo.png" alt="" width="829" height="97" fetchpriority="high" />
+      <span aria-hidden="true"></span>
+    </div>
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
