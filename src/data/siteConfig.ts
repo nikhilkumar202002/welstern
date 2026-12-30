@@ -7,6 +7,7 @@
  */
 
 import logoGold from '../assets/logos/weltstern-logo.png'
+import logoDivisions from '../assets/logos/V-card.png'
 
 export type NavItem = { label: string; to: string }
 
@@ -31,6 +32,8 @@ export const siteConfig = {
   logo: {
     src: logoGold as string | null,
     srcOnDark: logoGold as string | null,
+    /** Wordmark with the four division icons, used in the header. */
+    srcHeader: logoDivisions,
     alt: 'Weltstern Dental',
     isPlaceholder: false,
   },

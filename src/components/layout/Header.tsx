@@ -65,7 +65,7 @@ export default function Header() {
       >
         <Container className={`flex items-center justify-between gap-6 transition-all duration-500 ease-lux ${scrolled ? 'h-[72px]' : 'h-[76px] lg:h-[84px] 2xl:h-[96px]'}`}>
           <Link to="/" aria-label="Weltstern Dental: home" className="shrink-0">
-            <Logo dark />
+            <Logo dark withDivisions />
           </Link>
 
           <nav aria-label="Primary" className="hidden lg:block">
