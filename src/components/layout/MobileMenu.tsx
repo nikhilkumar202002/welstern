@@ -75,13 +75,13 @@ export default function MobileMenu({ open, onClose, onBook }: Props) {
               </ul>
               <ul className="mt-6 space-y-1">
                 {siteConfig.secondaryNav.filter((n) => n.to !== '/book').map((n) => (
-                  <li key={n.to}><NavLink to={n.to} onClick={onClose} className="block py-2 text-[0.8rem] font-medium uppercase tracking-[0.16em] text-muted">{n.label}</NavLink></li>
+                  <li key={n.to}><NavLink to={n.to} onClick={onClose} className="block py-2 text-[0.8rem] font-medium uppercase text-muted">{n.label}</NavLink></li>
                 ))}
               </ul>
             </nav>
             <div className="border-t border-line p-5 sm:p-8">
               <Button className="w-full" arrow onClick={() => { onClose(); onBook() }}>Book a Consultation</Button>
-              <p className="mt-4 text-center text-[0.7rem] uppercase tracking-[0.24em] text-muted">Part of Weltstern</p>
+              <p className="mt-4 text-center text-[0.7rem] uppercase text-muted">Part of Weltstern</p>
             </div>
           </motion.div>
         </motion.div>

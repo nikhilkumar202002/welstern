@@ -19,7 +19,7 @@ export default function GallerySection() {
     <section aria-labelledby="gallery-title" className="section-y bg-forest text-ivory">
       <Container>
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-light">Gallery</p>
+          <p className="text-[0.75rem] font-medium uppercase text-gold-light">Gallery</p>
           <h2 id="gallery-title" className="mt-4 text-display text-ivory">
             Inside <span className="text-gold-light">Weltstern Dental.</span>
           </h2>

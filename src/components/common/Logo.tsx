@@ -1,15 +1,12 @@
 import { siteConfig } from '../../data/siteConfig'
 
-type Props = { dark?: boolean; className?: string; compact?: boolean; withDivisions?: boolean }
+type Props = { dark?: boolean; className?: string; compact?: boolean }
 
 /**
  * Single logo swap point: renders the file set in siteConfig.logo.
  */
-export default function Logo({ dark, className = '', withDivisions }: Props) {
+export default function Logo({ dark, className = '' }: Props) {
   const { logo } = siteConfig
-  if (withDivisions) {
-    return <img src={logo.srcHeader} alt={logo.alt} width={441} height={190} className={`h-14 w-auto lg:h-16 ${className}`} />
-  }
   const file = dark ? logo.srcOnDark ?? logo.src : logo.src
   if (file) {
     return (
@@ -20,7 +17,7 @@ export default function Logo({ dark, className = '', withDivisions }: Props) {
   }
   return (
     <span className={`inline-flex flex-col leading-none ${className}`} data-logo-placeholder="true">
-      <span className={`font-serif text-[1.65rem] font-medium tracking-[0.2em] ${dark ? 'text-ivory' : 'text-forest'}`}>WELTSTERN</span>
+      <span className={`font-serif text-[1.65rem] font-medium ${dark ? 'text-ivory' : 'text-forest'}`}>WELTSTERN</span>
     </span>
   )
 }

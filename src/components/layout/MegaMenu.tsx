@@ -20,7 +20,7 @@ export default function MegaMenu({ id, onNavigate }: Props) {
       <Container className="grid grid-cols-12 gap-10 py-12">
         <div className="col-span-3 border-r border-line pr-10">
           <p className="font-serif text-[2rem] leading-tight text-forest">Care shaped around <em className="text-gold-deep">your</em> smile.</p>
-          <Link to="/treatments" onClick={onNavigate} className="mt-8 inline-flex items-center gap-2 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-forest hover:text-gold-deep">
+          <Link to="/treatments" onClick={onNavigate} className="mt-8 inline-flex items-center gap-2 text-[0.78rem] font-medium uppercase text-forest hover:text-gold-deep">
             <span className="link-underline pb-0.5">View all treatments</span>
             <ArrowRight aria-hidden className="h-3.5 w-3.5" strokeWidth={1.4} />
           </Link>
@@ -39,7 +39,7 @@ export default function MegaMenu({ id, onNavigate }: Props) {
           <div className="aspect-[4/5] overflow-hidden rounded-lg">
             <img src={images.sCosmetic.src} alt="" loading="lazy" className="h-full w-full object-cover transition-transform duration-700 ease-lux group-hover:scale-[1.04]" />
           </div>
-          <p className="mt-4 text-[0.68rem] font-medium uppercase tracking-[0.2em] text-muted">Featured</p>
+          <p className="mt-4 text-[0.68rem] font-medium uppercase text-muted">Featured</p>
           <p className="mt-1 font-serif text-xl text-forest">Cosmetic Dentistry</p>
         </Link>
       </Container>

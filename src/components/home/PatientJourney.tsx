@@ -20,7 +20,7 @@ export default function PatientJourney() {
         {/* Heading row: title left, intro + CTA right */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-6">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Your patient journey</p>
+            <p className="text-[0.75rem] font-medium uppercase text-gold-deep">Your patient journey</p>
             <h2 id="journey-title" className="mt-4 text-display">
               A Thoughtful Journey <br />
               <span className="text-gold-deep">Towards Your Smile.</span>
@@ -53,7 +53,7 @@ export default function PatientJourney() {
                 >
                   <Icon className="h-5 w-5" strokeWidth={1.4} />
                 </span>
-                <span aria-hidden className="text-[0.75rem] font-medium tracking-[0.18em] text-muted transition-colors duration-300 group-hover:text-gold-light">
+                <span aria-hidden className="text-[0.75rem] font-medium text-muted transition-colors duration-300 group-hover:text-gold-light">
                   Step {String(i + 1).padStart(2, '0')}
                 </span>
               </div>

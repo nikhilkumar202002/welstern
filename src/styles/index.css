@@ -53,7 +53,7 @@
       transition-colors duration-300 focus:border-forest focus:outline-none focus:ring-1 focus:ring-forest;
   }
   .field[aria-invalid='true'] { @apply border-red-700 focus:ring-red-700; }
-  .label { @apply mb-2 block text-[0.8rem] font-medium uppercase tracking-[0.14em] text-forest; }
+  .label { @apply mb-2 block text-[0.8rem] font-medium uppercase text-forest; }
 }
 
 /* Section heading sizes on larger screens (base 40px + weight set in tailwind.config.js) */

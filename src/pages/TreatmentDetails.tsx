@@ -37,7 +37,7 @@ export default function TreatmentDetails() {
           </div>
           <Reveal className="lg:col-span-6 lg:col-start-7">
             <p className="font-serif text-[clamp(1.35rem,1.1rem+0.6vw,1.75rem)] leading-snug text-forest">{t.intro}</p>
-            <h2 className="mt-12 font-sans text-[0.75rem] font-medium uppercase tracking-[0.22em] text-gold-deep">What your consultation includes</h2>
+            <h2 className="mt-12 font-sans text-[0.75rem] font-medium uppercase text-gold-deep">What your consultation includes</h2>
             <ul className="mt-4 border-t border-line">
               {t.considerations.map((c) => (
                 <li key={c} className="border-b border-line py-5 text-ink/85">{c}</li>
@@ -54,7 +54,7 @@ export default function TreatmentDetails() {
         <Container>
           <div className="flex items-end justify-between gap-6">
             <h2 className="text-display">Related <em className="text-gold-deep">treatments</em></h2>
-            <Link to="/treatments" className="hidden text-[0.78rem] font-medium uppercase tracking-[0.16em] text-forest hover:text-gold-deep sm:block">View all</Link>
+            <Link to="/treatments" className="hidden text-[0.78rem] font-medium uppercase text-forest hover:text-gold-deep sm:block">View all</Link>
           </div>
           <ul className="mt-14 grid gap-12 md:grid-cols-2 lg:grid-cols-3">
             {related.map((r) => <li key={r.slug}><TreatmentCard treatment={r} index={treatments.indexOf(r)} /></li>)}

@@ -15,7 +15,7 @@ export default function Contact() {
       <section className="section-y bg-white">
         <Container className="grid gap-14 lg:grid-cols-12 lg:gap-8">
           <Reveal className="lg:col-span-4">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Our clinics</p>
+            <p className="text-[0.75rem] font-medium uppercase text-gold-deep">Our clinics</p>
             <div className="mt-6 space-y-4">
               {c.locations.map((loc) => (
                 <div key={loc.name} className="rounded-lg border border-line bg-ivory p-6">
@@ -35,7 +35,7 @@ export default function Contact() {
               <div className="mt-4 flex gap-3 rounded-lg border border-line p-6">
                 <Clock aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-gold-deep" strokeWidth={1.5} />
                 <div>
-                  <p className="text-[0.75rem] font-medium uppercase tracking-[0.2em] text-muted">Working hours</p>
+                  <p className="text-[0.75rem] font-medium uppercase text-muted">Working hours</p>
                   <div className="mt-2 space-y-1 text-[0.9375rem] text-ink/80">{c.hours.map((h) => <p key={h}>{h}</p>)}</div>
                 </div>
               </div>

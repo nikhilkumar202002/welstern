@@ -18,7 +18,7 @@ export default function AboutSection() {
         {/* Row 1: heading left, intro right — both columns share one baseline */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end lg:gap-8">
           <Reveal className="lg:col-span-6">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">About Weltstern Dental</p>
+            <p className="text-[0.75rem] font-medium uppercase text-gold-deep">About Weltstern Dental</p>
             <h2 id="about-title" className="mt-4 text-display">
               Thoughtful Dentistry, <br className="hidden md:block" />
               <span className="text-gold-deep">Shaped Around You.</span>
@@ -55,7 +55,7 @@ export default function AboutSection() {
                   <div className="flex-1">
                     <div className="flex items-baseline justify-between gap-4">
                       <h3 className="font-serif text-[1.125rem] leading-tight text-forest">{title}</h3>
-                      <span aria-hidden className="text-[0.75rem] font-medium tracking-[0.18em] text-muted">0{i + 1}</span>
+                      <span aria-hidden className="text-[0.75rem] font-medium text-muted">0{i + 1}</span>
                     </div>
                     <p className="mt-2 text-[0.875rem] leading-normal text-muted">{text}</p>
                   </div>

@@ -4,7 +4,7 @@ import { treatments } from "../../data/treatments";
 import Logo from "../common/Logo";
 
 const colTitle =
-  "text-[0.7rem] font-medium uppercase tracking-[0.22em] text-gold-light";
+  "text-[0.7rem] font-medium uppercase text-gold-light";
 const linkCls =
   "link-underline text-[0.95rem] text-ivory/75 transition-colors hover:text-ivory";
 
@@ -17,7 +17,7 @@ export default function Footer() {
           <div className="lg:col-span-3">
             <Logo dark />
             {siteConfig.logo.isPlaceholder && (
-              <p className="mt-3 text-[0.68rem] uppercase tracking-[0.18em] text-ivory/40">
+              <p className="mt-3 text-[0.68rem] uppercase text-ivory/40">
                 Temporary wordmark · original logo to follow
               </p>
             )}
@@ -123,7 +123,7 @@ export default function Footer() {
         </div>
 
         <div className="mt-20 flex flex-col items-start justify-between gap-6 border-t border-ivory/15 pt-8 md:flex-row md:items-center">
-          <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.72rem] uppercase tracking-[0.22em]">
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-[0.72rem] uppercase">
             <span className="text-ivory/50">A Weltstern company ·</span>
             {divisions.map((d, i) => (
               <span key={d.label} className="flex items-center gap-3">

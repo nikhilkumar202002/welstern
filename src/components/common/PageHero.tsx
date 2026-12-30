@@ -29,7 +29,7 @@ export default function PageHero({ title, intro, crumbs = [], aside, image = ima
       <Container className="grid min-h-[440px] gap-10 pb-16 pt-10 md:min-h-[460px] 2xl:min-h-[520px] md:pb-24 md:pt-14 lg:grid-cols-12 lg:items-end">
         <div className="flex flex-col justify-between gap-12 lg:col-span-8 lg:self-stretch">
           <nav aria-label="Breadcrumb">
-            <ol className="flex flex-wrap items-center gap-2 text-[0.72rem] uppercase tracking-[0.18em] text-ivory/70">
+            <ol className="flex flex-wrap items-center gap-2 text-[0.72rem] uppercase text-ivory/70">
               <li><Link to="/" className="hover:text-gold-light">Home</Link></li>
               {crumbs.map((c) => (
                 <li key={c.label} className="flex items-center gap-2">

@@ -19,7 +19,7 @@ export default function PatientExperience() {
       <Container>
         {/* Centred heading */}
         <Reveal className="mx-auto max-w-2xl text-center">
-          <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">The patient experience</p>
+          <p className="text-[0.75rem] font-medium uppercase text-gold-deep">The patient experience</p>
           <h2 id="experience-title" className="mt-4 text-display">
             A Different Kind <br />
             <span className="text-gold-deep">of Dental Experience.</span>

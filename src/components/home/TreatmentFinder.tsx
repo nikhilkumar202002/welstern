@@ -36,7 +36,7 @@ export default function TreatmentFinder() {
         {/* Heading row: title left, intro right */}
         <Reveal className="grid gap-6 lg:grid-cols-12 lg:items-end lg:gap-8">
           <div className="lg:col-span-7">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Treatment finder</p>
+            <p className="text-[0.75rem] font-medium uppercase text-gold-deep">Treatment finder</p>
             <h2 id="finder-title" className="mt-4 text-display">
               How Can We Help <span className="text-gold-deep">You Smile?</span>
             </h2>
@@ -85,7 +85,7 @@ export default function TreatmentFinder() {
               className="grid gap-10 p-6 md:p-10 lg:grid-cols-12 lg:gap-12 lg:p-12"
             >
               <div className="flex flex-col lg:col-span-4">
-                <p className="text-[0.75rem] font-medium uppercase tracking-[0.22em] text-gold-deep">Where we might begin</p>
+                <p className="text-[0.75rem] font-medium uppercase text-gold-deep">Where we might begin</p>
                 <h3 className="mt-4 font-serif text-[1.5rem] leading-snug text-forest">{current.label}</h3>
                 <p className="mt-4 text-[1.0625rem] leading-relaxed text-muted">{current.note}</p>
                 <div className="mt-8">

@@ -24,7 +24,7 @@ export default {
         // Section headings (every section except the hero): 40px → 48px (md) → 56px (lg), semibold. Larger sizes are in index.css
         display: ['2.5rem', { lineHeight: '1.1', letterSpacing: '-0.01em', fontWeight: '600' }],
         title: ['clamp(1.5rem, 1.2rem + 0.8vw, 1.875rem)', { lineHeight: '1.15' }],
-        eyebrow: ['0.75rem', { lineHeight: '1', letterSpacing: '0.24em' }],
+        eyebrow: ['0.75rem', { lineHeight: '1', letterSpacing: '0' }],
       },
       maxWidth: { site: '1440px', inner: '1280px' },
       borderRadius: { sm: '4px', DEFAULT: '6px', md: '10px', lg: '16px' },

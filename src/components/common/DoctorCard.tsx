@@ -14,7 +14,7 @@ export default function DoctorCard({ doctor, index }: { doctor: Doctor; index: n
       <div className="mt-6">
         <h3 className="text-title text-forest">{doctor.name ?? 'Specialist name'}</h3>
         <p className="mt-1 text-[0.95rem] text-muted">{doctor.designation ?? 'Designation & qualifications'}</p>
-        <p className="mt-3 border-t border-line pt-3 text-[0.78rem] font-medium uppercase tracking-[0.16em] text-gold-deep">{doctor.specialisation}</p>
+        <p className="mt-3 border-t border-line pt-3 text-[0.78rem] font-medium uppercase text-gold-deep">{doctor.specialisation}</p>
       </div>
     </article>
   )

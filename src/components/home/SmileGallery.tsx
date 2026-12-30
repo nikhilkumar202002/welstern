@@ -27,7 +27,7 @@ export default function SmileGallery() {
         {/* Heading row: title left, intro right, sharing one baseline */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-6">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Smile stories</p>
+            <p className="text-[0.75rem] font-medium uppercase text-gold-deep">Smile stories</p>
             <h2 id="stories-title" className="mt-4 text-display">
               Every Smile <br />
               <span className="text-gold-deep">Has a Story.</span>
@@ -61,7 +61,7 @@ export default function SmileGallery() {
               </div>
               <footer className="border-t border-ivory/15 pt-5">
                 <p className="font-serif text-[1.125rem] leading-tight text-ivory">Patient name</p>
-                <p className="mt-1 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-gold-light">Treatment</p>
+                <p className="mt-1 text-[0.75rem] font-medium uppercase text-gold-light">Treatment</p>
               </footer>
             </blockquote>
           </Reveal>

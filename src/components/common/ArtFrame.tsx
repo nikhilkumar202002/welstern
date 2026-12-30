@@ -31,7 +31,7 @@ export default function ArtFrame({ label, note = 'Photography to follow', tone =
       )}
       <div className="absolute inset-x-6 bottom-6 flex items-end justify-between gap-4 md:inset-x-8 md:bottom-8">
         <div>
-          <p className={`text-[0.68rem] font-medium uppercase tracking-[0.22em] ${dark ? 'text-gold-light' : 'text-gold-deep'}`}>{note}</p>
+          <p className={`text-[0.68rem] font-medium uppercase ${dark ? 'text-gold-light' : 'text-gold-deep'}`}>{note}</p>
           <p className={`mt-1.5 font-serif text-lg leading-snug ${dark ? 'text-ivory/85' : 'text-forest/80'}`}>{label}</p>
         </div>
         <ImageIcon aria-hidden className={`h-4 w-4 shrink-0 ${dark ? 'text-gold-light/60' : 'text-gold/70'}`} strokeWidth={1.2} />

@@ -10,7 +10,7 @@ export default function SpecialistsSection() {
       <Container>
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-6">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">Our specialists</p>
+            <p className="text-[0.75rem] font-medium uppercase text-gold-deep">Our specialists</p>
             <h2 id="team-title" className="mt-4 text-display">
               Expertise with <br />
               <span className="text-gold-deep">a Personal Touch.</span>

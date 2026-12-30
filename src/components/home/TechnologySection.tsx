@@ -51,7 +51,7 @@ export default function TechnologySection() {
         {/* Heading row */}
         <div className="grid gap-8 lg:grid-cols-12 lg:items-end">
           <Reveal className="lg:col-span-7">
-            <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-light">
+            <p className="text-[0.75rem] font-medium uppercase text-gold-light">
               Technology &amp; technique
             </p>
             <h2 id="tech-title" className="mt-4 text-display text-ivory">
@@ -103,7 +103,7 @@ export default function TechnologySection() {
             className="flex flex-col justify-between gap-8 rounded-lg bg-gold p-8 text-forest-deep md:p-10 lg:col-span-5"
           >
             <div>
-              <p className="text-[0.75rem] font-medium uppercase tracking-[0.22em] text-forest-deep/70">
+              <p className="text-[0.75rem] font-medium uppercase text-forest-deep/70">
                 Our approach
               </p>
               <p className="mt-4 max-w-sm font-serif text-[1.5rem] leading-tight">
