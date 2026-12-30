@@ -30,7 +30,7 @@ export default function TreatmentDetails() {
         intro={t.heading ?? t.short}
         aside={!t.confirmed && <PlaceholderTag dark>Proposed content · awaiting clinic review</PlaceholderTag>}
       />
-      <section className="section-y bg-white">
+      <section className="section-y bg-cream">
         <Container className="grid gap-14 lg:grid-cols-12 lg:items-center lg:gap-8">
           <div className="lg:col-span-5">
             {t.image ? <ImageReveal image={t.image} className="aspect-[4/5] rounded-lg" /> : <ArtFrame label={t.imageNote} className="aspect-[4/5] rounded-lg" />}
@@ -61,7 +61,7 @@ export default function TreatmentDetails() {
           </ul>
         </Container>
       </section>
-      <FAQSection />
+      <FAQSection marble />
     </>
   )
 }

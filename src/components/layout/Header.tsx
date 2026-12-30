@@ -49,11 +49,16 @@ export default function Header() {
             </span>
           </p>
           <div className="flex items-center gap-6 uppercase">
-            {siteConfig.contact.locations.map((loc) => (
-              <a key={loc.name} href={`tel:${loc.phone.replace(/\s/g, '')}`} className="hidden whitespace-nowrap hover:text-gold-light xl:inline">
-                <span className="text-gold-light">{loc.name}</span> {loc.phone}
+            {siteConfig.contact.phone && (
+              <a href={`tel:${siteConfig.contact.phone.replace(/\s/g, '')}`} className="whitespace-nowrap hover:text-gold-light">
+                <span className="text-gold-light">Call us</span> {siteConfig.contact.phone}
               </a>
-            ))}
+            )}
+            {siteConfig.contact.email && (
+              <a href={`mailto:${siteConfig.contact.email}`} className="hidden whitespace-nowrap normal-case hover:text-gold-light xl:inline">
+                {siteConfig.contact.email}
+              </a>
+            )}
             <Link to="/contact" className="link-underline whitespace-nowrap hover:text-gold-light">Patient assistance</Link>
           </div>
         </Container>

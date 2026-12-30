@@ -3,6 +3,7 @@ import PageHero from '../components/common/PageHero'
 import PatientExperienceSection from '../components/home/PatientExperience'
 import PatientJourney from '../components/home/PatientJourney'
 import SmileGallery from '../components/home/SmileGallery'
+import TestimonialsSection from '../components/home/TestimonialsSection'
 import FAQSection from '../components/home/FAQSection'
 import AppointmentSection from '../components/home/AppointmentSection'
 
@@ -14,6 +15,7 @@ export default function PatientExperience() {
       <PatientExperienceSection />
       <PatientJourney />
       <SmileGallery />
+      <TestimonialsSection />
       <FAQSection />
       <AppointmentSection />
     </>

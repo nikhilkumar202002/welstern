@@ -1,4 +1,4 @@
-import { Clock, MapPin, Phone } from 'lucide-react'
+import { Clock, Mail, MapPin, Phone } from 'lucide-react'
 import { usePageMeta } from '../hooks/usePageMeta'
 import PageHero from '../components/common/PageHero'
 import Container from '../components/common/Container'
@@ -31,6 +31,15 @@ export default function Contact() {
                 </div>
               ))}
             </div>
+            {c.email && (
+              <div className="mt-4 flex gap-3 rounded-lg border border-line p-6">
+                <Mail aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-gold-deep" strokeWidth={1.5} />
+                <div>
+                  <p className="text-[0.75rem] font-medium uppercase text-muted">Email</p>
+                  <a href={`mailto:${c.email}`} className="link-underline mt-2 inline-block text-[0.9375rem] text-forest hover:text-gold-deep">{c.email}</a>
+                </div>
+              </div>
+            )}
             {c.hours && (
               <div className="mt-4 flex gap-3 rounded-lg border border-line p-6">
                 <Clock aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-gold-deep" strokeWidth={1.5} />

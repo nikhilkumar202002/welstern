@@ -8,6 +8,7 @@ import Treatments from './pages/Treatments'
 import TreatmentDetails from './pages/TreatmentDetails'
 import Specialists from './pages/Specialists'
 import PatientExperience from './pages/PatientExperience'
+import Gallery from './pages/Gallery'
 import Technology from './pages/Technology'
 import International from './pages/International'
 import Contact from './pages/Contact'
@@ -32,6 +33,7 @@ export default function App() {
               <Route path="treatments/:slug" element={<TreatmentDetails />} />
               <Route path="specialists" element={<Specialists />} />
               <Route path="patient-experience" element={<PatientExperience />} />
+              <Route path="gallery" element={<Gallery />} />
               <Route path="technology" element={<Technology />} />
               <Route path="international-patients" element={<International />} />
               <Route path="contact" element={<Contact />} />

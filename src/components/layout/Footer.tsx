@@ -29,7 +29,7 @@ export default function Footer() {
           <nav aria-label="Quick links" className="lg:col-span-2">
             <p className={colTitle}>Explore</p>
             <ul className="mt-6 space-y-3">
-              {[...siteConfig.nav.slice(1), ...siteConfig.secondaryNav].map(
+              {[...siteConfig.nav.slice(1), ...siteConfig.footerNav, ...siteConfig.secondaryNav].map(
                 (n) => (
                   <li key={n.to}>
                     <Link to={n.to} className={linkCls}>
@@ -93,6 +93,16 @@ export default function Footer() {
                 </address>
               ))}
             </div>
+            {contact.email && (
+              <div className="mt-8 border-t border-ivory/15 pt-6">
+                <p className={colTitle}>Email</p>
+                <p className="mt-3">
+                  <a href={`mailto:${contact.email}`} className={linkCls}>
+                    {contact.email}
+                  </a>
+                </p>
+              </div>
+            )}
             {contact.hours && (
               <div className="mt-8 border-t border-ivory/15 pt-6">
                 <p className={colTitle}>Working hours</p>

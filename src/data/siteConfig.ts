@@ -46,9 +46,10 @@ export const siteConfig = {
   /** Contact details confirmed by the client. Kochi is the primary clinic. */
   contact: {
     confirmed: true,
-    phone: '+91 8878478488' as string | null,
+    /** Main calling number: used by the top bar and the mobile sticky bar. */
+    phone: '+91 88 784 784 88' as string | null,
     whatsapp: null as string | null,
-    email: null as string | null,
+    email: 'info@weltstern.org' as string | null,
     addressLines: null as string[] | null,
     city: 'Kochi · Bengaluru' as string | null,
     hours: ['Monday – Saturday: 10:00 am – 7:30 pm', 'Sunday: Closed'] as string[] | null,
@@ -87,8 +88,13 @@ export const siteConfig = {
     { label: 'About Us', to: '/about' },
     { label: 'Treatments', to: '/treatments' },
     { label: 'Our Specialists', to: '/specialists' },
-    { label: 'Patient Experience', to: '/patient-experience' },
+    { label: 'Gallery', to: '/gallery' },
     { label: 'Contact', to: '/contact' },
+  ] as NavItem[],
+
+  /** Footer-only links: not shown in the header or mobile menu. */
+  footerNav: [
+    { label: 'Patient Experience', to: '/patient-experience' },
   ] as NavItem[],
 
   secondaryNav: [
