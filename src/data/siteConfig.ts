@@ -59,7 +59,7 @@ export const siteConfig = {
     locations: [
       {
         name: 'Kochi',
-        addressLines: ['Second Floor, Keyhole Clinic', 'Metro Pillar No. 448, Edapally P.O.', 'Kochi, Kerala, India – 682024'],
+        addressLines: ['Second Floor, Keyhole Clinic', 'Metro Pillar No. 448, Edappally P.O.', 'Kochi, Kerala, India – 682024'],
         phone: '+91 8878478488',
         mapUrl: 'https://maps.app.goo.gl/JQ86vtZVzfBj5Xze6',
       },

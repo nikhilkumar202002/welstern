@@ -8,10 +8,10 @@ import AppointmentSection from '../components/home/AppointmentSection'
 import { treatments } from '../data/treatments'
 
 export default function Treatments() {
-  usePageMeta('Treatments', 'Explore personalised dental treatments at Weltstern Dental, from general and cosmetic dentistry to orthodontics, pediatric and emergency care.')
+  usePageMeta('Treatments', 'Explore personalised dental treatments at Weltstern Dental, from general and cosmetic dentistry to orthodontics, paediatric and emergency care.')
   return (
     <>
-      <PageHero crumbs={[{ label: 'Treatments' }]} title={<>Expert care for <em className="text-gold-deep">every kind of smile.</em></>} intro="Explore personalised dental treatments designed around your oral health, comfort, and individual goals." />
+      <PageHero crumbs={[{ label: 'Treatments' }]} title={<>Expert care for <em className="text-gold-deep">every kind of smile.</em></>} intro="Explore personalised dental treatments designed around your oral health, comfort and individual goals." />
       <section aria-label="Our services" className="border-b border-line bg-white py-16 md:py-24">
         <Container>
           <ul className="grid gap-x-8 gap-y-14 md:grid-cols-2 lg:grid-cols-3 lg:gap-x-10">

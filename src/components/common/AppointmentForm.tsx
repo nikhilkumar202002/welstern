@@ -51,7 +51,7 @@ export default function AppointmentForm({ defaultTreatment = '', dark, compact, 
         <p className={`mt-5 text-[0.7rem] font-medium uppercase tracking-[0.22em] ${dark ? 'text-gold-light' : 'text-gold-deep'}`}>Demonstration only</p>
         <h3 className={`mt-3 font-serif text-3xl ${dark ? 'text-ivory' : 'text-forest'}`}>Thank you. This is a preview confirmation.</h3>
         <p className={`mt-4 max-w-md ${dark ? 'text-ivory/80' : 'text-muted'}`}>
-          In this client preview no details have been sent or stored, and <strong className="font-medium">no appointment has been booked</strong>. Once live, the clinic team will contact you to arrange a convenient time.
+          In this client preview, no details have been sent or stored, and <strong className="font-medium">no appointment has been booked</strong>. Once live, the clinic team will contact you to arrange a convenient time.
         </p>
         <div className="mt-8 flex flex-wrap gap-4">
           <Button variant={dark ? 'outlineLight' : 'outline'} onClick={() => setSubmitted(false)}>Start a new request</Button>

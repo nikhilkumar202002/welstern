@@ -24,7 +24,7 @@ export default function GallerySection() {
             Inside <span className="text-gold-light">Weltstern Dental.</span>
           </h2>
           <p className="mx-auto mt-6 max-w-xl text-[1.0625rem] leading-normal text-ivory/80">
-            A glimpse of our calm, modern clinic and the careful, personal treatment our patients receive every day.
+            A glimpse of the calm setting and careful, personal treatment we aim to offer every patient.
           </p>
         </Reveal>
 

@@ -35,7 +35,7 @@ export default function SmileGallery() {
           </Reveal>
           <Reveal delay={0.08} className="lg:col-span-5 lg:col-start-8">
             <p className="text-[1.0625rem] leading-normal text-muted">
-              Genuine patient stories and before-and-after images, shared only with each patient’s explicit consent.
+              The images below are for illustration only. Genuine patient stories and before-and-after images will be shared here only with each patient’s explicit consent.
             </p>
           </Reveal>
         </div>

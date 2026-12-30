@@ -6,7 +6,7 @@ import ParallaxImage from '../common/ParallaxImage'
 import Reveal from '../common/Reveal'
 
 const points: { icon: LucideIcon; title: string; text: string }[] = [
-  { icon: MessageCircle, title: 'Thoughtful patient consultations', text: 'Time to talk, to listen, and to understand what matters to you before anything else.' },
+  { icon: MessageCircle, title: 'Thoughtful patient consultations', text: 'Time to talk, to listen and to understand what matters to you before anything else.' },
   { icon: Route, title: 'Personalised treatment planning', text: 'Recommendations shaped around your oral health, your priorities and your pace.' },
   { icon: HeartPulse, title: 'A focus on comfort and wellbeing', text: 'A calm setting and clear communication, so that every visit feels considered.' },
 ]
@@ -20,8 +20,8 @@ export default function AboutSection() {
           <Reveal className="lg:col-span-6">
             <p className="text-[0.75rem] font-medium uppercase tracking-[0.24em] text-gold-deep">About Weltstern Dental</p>
             <h2 id="about-title" className="mt-4 text-display">
-              Thoughtful dentistry, <br className="hidden md:block" />
-              <span className="text-gold-deep">shaped around you</span>
+              Thoughtful Dentistry, <br className="hidden md:block" />
+              <span className="text-gold-deep">Shaped Around You.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.08} className="lg:col-span-6">

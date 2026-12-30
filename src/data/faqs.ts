@@ -10,7 +10,7 @@ export const faqs = [
   },
   {
     q: 'How is my treatment plan created?',
-    a: 'Each plan is based on your examination, your oral health and the goals you share with us. Options are explained in plain language and you are given time to ask questions before deciding anything.',
+    a: 'Each plan is based on your examination, your oral health and the goals you share with us. Options are explained in plain language, and you are given time to ask questions before deciding anything.',
   },
   {
     q: 'Can I discuss cosmetic dental treatment options?',
@@ -18,6 +18,6 @@ export const faqs = [
   },
   {
     q: 'How can I contact the clinic?',
-    a: 'Our contact details will be published here shortly. In the meantime, please use the consultation request form and our team will respond.',
+    a: 'You can call our Kochi clinic on +91 8878478488 or our Bengaluru clinic on +91 8008009043, or use the consultation request form and our team will respond.',
   },
 ]

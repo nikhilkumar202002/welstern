@@ -9,7 +9,7 @@ export type TreatmentCategory =
   | 'Cosmetic Dentistry'
   | 'Restorative Dentistry'
   | 'Orthodontics'
-  | 'Pediatric Dentistry'
+  | 'Paediatric Dentistry'
   | 'Emergency Dental Care'
 
 export type Treatment = {
@@ -34,7 +34,7 @@ export const treatmentCategories: { name: TreatmentCategory; description: string
   { name: 'Cosmetic Dentistry', description: 'Refining the appearance of your smile' },
   { name: 'Restorative Dentistry', description: 'Rebuilding comfort, function and form' },
   { name: 'Orthodontics', description: 'Thoughtful alignment at every age' },
-  { name: 'Pediatric Dentistry', description: 'Gentle, reassuring care for younger patients' },
+  { name: 'Paediatric Dentistry', description: 'Gentle, reassuring care for younger patients' },
   { name: 'Emergency Dental Care', description: 'Prompt help when you are in pain or discomfort' },
 ]
 
@@ -44,9 +44,9 @@ export const treatments: Treatment[] = [
     image: images.sGeneral,
     name: 'General Dentistry',
     category: 'General Dentistry',
-    short: 'Preventive check-ups, professional hygiene, and everyday care to global clinical standards.',
+    short: 'Preventive check-ups, professional hygiene and everyday care that follows global clinical standards.',
     intro:
-      'Regular care is the foundation of a healthy smile. Routine check-ups, professional hygiene, and early attention to any concerns keep your teeth and gums healthy in a calm, comfortable setting.',
+      'Regular care is the foundation of a healthy smile. Routine check-ups, professional hygiene and early attention to any concerns keep your teeth and gums healthy in a calm, comfortable setting.',
     considerations: ['Thorough examination of teeth and gums', 'Professional cleaning where appropriate', 'Personalised home-care advice'],
     imageNote: 'Hygiene appointment photography',
     featured: true,
@@ -59,7 +59,7 @@ export const treatments: Treatment[] = [
     category: 'Cosmetic Dentistry',
     short: 'Thoughtful aesthetic care designed around natural harmony.',
     intro:
-      'Cosmetic dentistry starts by listening to what bothers you about your smile and what feels natural to you. Whether you are considering whitening, veneers, or a broader smile design, we look at your teeth and gums first, map out realistic options around your visit, and keep every step easy to follow.',
+      'Cosmetic dentistry starts by listening to what bothers you about your smile and what feels natural to you. Whether you are considering whitening, veneers or a broader smile design, we look at your teeth and gums first, map out realistic options with you and keep every step easy to follow.',
     considerations: ['A detailed conversation about your goals', 'Shade, shape and proportion considered together', 'A proposed plan you can review before deciding'],
     imageNote: 'Smile design consultation',
     featured: true,
@@ -73,7 +73,7 @@ export const treatments: Treatment[] = [
     short: 'Rebuilding comfort, function and form.',
     heading: 'Precision restorative care designed to last.',
     intro:
-      'Restorative dentistry helps repair worn, damaged, or missing teeth so your smile feels comfortable and functional again. Whether you need fillings, crowns, root canal treatment, or implants, we follow strict international clinical standards—explaining every option clearly and planning care smoothly around your trip.',
+      'Restorative dentistry helps repair worn, damaged or missing teeth so your smile feels comfortable and functional again. Whether you need fillings, crowns, root canal treatment or implants, we follow strict international clinical standards, explaining every option clearly and planning care smoothly around your schedule.',
     considerations: ['Clinical assessment and imaging where needed', 'Options and alternatives explained', 'Planned follow-up appointments'],
     imageNote: 'Restorative consultation photography',
     featured: true,
@@ -86,7 +86,7 @@ export const treatments: Treatment[] = [
     category: 'Orthodontics',
     short: 'Carefully planned alignment for lasting comfort and a confident smile at every age.',
     intro:
-      'Orthodontic care gently guides teeth into a healthier, more balanced position. Many patients prefer clear aligners for their comfort, discretion, and ease in daily routines—and your dentist will walk you through every suitable option and what it involves day to day',
+      'Orthodontic care gently guides teeth into a healthier, more balanced position. Many patients prefer clear aligners for their comfort, discretion and ease in daily routines. Your dentist will walk you through every suitable option and what it involves day to day.',
     considerations: ['Assessment of your bite and alignment', 'Options explained side by side', 'Regular progress reviews'],
     imageNote: 'Aligner lifestyle portrait',
     featured: true,
@@ -95,11 +95,11 @@ export const treatments: Treatment[] = [
   {
     slug: 'pediatric-dentistry',
     image: images.sPediatric,
-    name: 'Pediatric Dentistry',
-    category: 'Pediatric Dentistry',
+    name: 'Paediatric Dentistry',
+    category: 'Paediatric Dentistry',
     short: 'Gentle, reassuring dental care for babies, children and teens.',
     intro:
-      'We know how important it is for parents to trust who is caring for their child. We keep visits calm, gentle, and easy to follow at your child\'s pace—with zero pressure—while partnering with you to protect growing teeth and build healthy habits early.',
+      'We know how important it is for parents to trust who is caring for their child. We keep visits calm, gentle and easy to follow at your child\'s pace, with zero pressure, while partnering with you to protect growing teeth and build healthy habits early.',
     considerations: ['A relaxed introduction to the clinic', 'Check-ups and preventive care for growing teeth', 'Practical advice for parents on home care'],
     imageNote: 'Young patient during a gentle check-up',
     featured: true,
@@ -110,7 +110,7 @@ export const treatments: Treatment[] = [
     image: images.sEmergency,
     name: 'Emergency Dental Care',
     category: 'Emergency Dental Care',
-    short: 'Timely care for toothache, dental injuries, and broken teeth.',
+    short: 'Timely care for toothache, dental injuries and broken teeth.',
     intro:
       'Dental problems rarely arrive at a convenient time. If you have severe pain, swelling, a broken or knocked-out tooth, or a lost filling or crown, please call the clinic right away and we will do our best to see you as soon as possible.',
     considerations: ['Assessment and relief of pain', 'Stabilising the problem as a first step', 'A clear plan for any further treatment'],

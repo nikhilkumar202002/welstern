@@ -4,15 +4,17 @@ import Container from '../common/Container'
 import Reveal from '../common/Reveal'
 
 /**
- * PLACEHOLDER TESTIMONIALS: sample copy for layout only.
- * Replace with verified patient reviews (shared with consent) before launch.
+ * Real reviews from the public Google listing of the Bengaluru clinic
+ * (Weltstern & Dezy Dental Clinic), copied on 30 December 2026. All are 5 stars.
+ * Wording is the reviewer's own; "…" marks where a review has been shortened.
  */
+const source = 'Google review · Bengaluru'
 const testimonials = [
-  { quote: 'From the first consultation everything was explained clearly and calmly. I never felt rushed, and the result looks completely natural.', name: 'Patient A.', treatment: 'Smile Design' },
-  { quote: 'I have always been nervous at the dentist. The team took the time to put me at ease, and the whole visit felt genuinely relaxed.', name: 'Patient B.', treatment: 'General Dentistry' },
-  { quote: 'The attention to detail is remarkable. Every step of my implant treatment was planned carefully and followed up thoughtfully.', name: 'Patient C.', treatment: 'Dental Implants' },
-  { quote: 'Our children actually look forward to their check-ups now. Gentle, patient and wonderfully kind care for the whole family.', name: 'Patient D.', treatment: 'Pediatric Dentistry' },
-  { quote: 'Travelling from abroad, I appreciated how smoothly everything was coordinated. Clear costs, clear plan, beautiful result.', name: 'Patient E.', treatment: 'Veneers' },
+  { quote: 'Dr. Anushka managed the entire treatment with patience and expertise. She took the time to explain each step and addressed all my concerns. The clinic staff are welcoming, well-organized and professional.', name: 'Raghunandan B' },
+  { quote: 'One of the best dental clinics in Bangalore – very clean and hygienic with excellent doctors, friendly staff, modern equipment, and top-quality treatment. The prices are also very reasonable for the level of care provided. Highly recommended!', name: 'Syed Ashyum' },
+  { quote: 'My dental experience was very good. … Dr Anushka was a great professional and did the dental work with no pain.', name: 'Zain Ahmed' },
+  { quote: '… this time Doctor Anushka treated it… again doing the best job!!!', name: 'C. Nithyashree' },
+  { quote: 'Very good experiences. … thanks once again.', name: 'Sumaiya Sarvath' },
 ]
 
 export default function TestimonialsSection() {
@@ -99,7 +101,7 @@ export default function TestimonialsSection() {
                   </div>
                   <figcaption className="border-t border-forest/10 pt-5">
                     <p className="font-serif text-[1.125rem] leading-tight text-forest">{t.name}</p>
-                    <p className="mt-1 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-gold-deep">{t.treatment}</p>
+                    <p className="mt-1 text-[0.75rem] font-medium uppercase tracking-[0.2em] text-gold-deep">{source}</p>
                   </figcaption>
                 </figure>
               </li>
