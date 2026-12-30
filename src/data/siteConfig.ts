@@ -64,6 +64,7 @@ export const siteConfig = {
         name: 'Bengaluru',
         addressLines: ['First Floor, Eden by MH, New Diagonal Road', 'Opp. Traffic Police Station, 4th Block, Jayanagar', 'Bengaluru, Karnataka – 560011'],
         phone: '+91 8008009043',
+        mapUrl: 'https://maps.app.goo.gl/SXjutw82mGr4okx9A',
       },
     ] as { name: string; addressLines: string[]; phone: string; mapUrl?: string }[],
   },
